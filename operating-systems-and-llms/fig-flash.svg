@@ -1,0 +1,70 @@
+<svg viewBox="0 0 720 322" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-flash" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-flash" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-flash" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<rect x="15" y="12" width="335" height="300" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<rect x="25" y="66" width="315" height="90" rx="6" class="box"/>
+<text x="332" y="82" class="t" text-anchor="end">HBM</text>
+<rect x="25" y="196" width="315" height="70" rx="6" class="box"/>
+<text x="33" y="258" class="t">ON-CHIP MEMORY</text>
+<rect x="370" y="12" width="335" height="300" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<rect x="380" y="66" width="315" height="90" rx="6" class="box"/>
+<text x="687" y="82" class="t" text-anchor="end">HBM</text>
+<rect x="380" y="196" width="315" height="70" rx="6" class="box"/>
+<text x="388" y="258" class="t">ON-CHIP MEMORY</text>
+<text x="27" y="34" class="h">Standard attention</text>
+<text x="27" y="52" class="s">three steps, with n × n matrices stored in between</text>
+<text x="37" y="88" class="s" style="font-size:11px">Q, K, V: 2 MiB each</text>
+<rect x="37" y="96" width="24" height="34" rx="3" class="blue"/>
+<text x="49" y="118" class="s" text-anchor="middle">Q</text>
+<rect x="65" y="96" width="24" height="34" rx="3" class="blue"/>
+<text x="77" y="118" class="s" text-anchor="middle">K</text>
+<rect x="283" y="96" width="24" height="34" rx="3" class="blue"/>
+<text x="295" y="118" class="s" text-anchor="middle">V</text>
+<rect x="135" y="94" width="66" height="50" rx="3" class="amber"/>
+<text x="168" y="115" class="s" text-anchor="middle">S: n × n</text>
+<text x="168" y="132" class="s" text-anchor="middle" style="font-size:11px">128 MiB</text>
+<rect x="211" y="94" width="66" height="50" rx="3" class="amber"/>
+<text x="244" y="115" class="s" text-anchor="middle">P: n × n</text>
+<text x="244" y="132" class="s" text-anchor="middle" style="font-size:11px">128 MiB</text>
+<rect x="311" y="96" width="24" height="34" rx="3" class="green"/>
+<text x="323" y="118" class="s" text-anchor="middle">O</text>
+<rect x="115" y="206" width="54" height="26" rx="3" class="violet"/>
+<text x="142" y="223" class="s" text-anchor="middle">QKᵀ</text>
+<rect x="195" y="206" width="66" height="26" rx="3" class="violet"/>
+<text x="228" y="223" class="s" text-anchor="middle">softmax</text>
+<rect x="285" y="206" width="44" height="26" rx="3" class="violet"/>
+<text x="307" y="223" class="s" text-anchor="middle">PV</text>
+<line x1="63" y1="133" x2="127" y2="203" class="ln" marker-end="url(#m-flash)"/>
+<line x1="147" y1="204" x2="161" y2="147" class="lna" marker-end="url(#ma-flash)"/>
+<line x1="185" y1="146" x2="215" y2="203" class="lna" marker-end="url(#ma-flash)"/>
+<line x1="237" y1="204" x2="239" y2="147" class="lna" marker-end="url(#ma-flash)"/>
+<line x1="265" y1="146" x2="293" y2="203" class="lna" marker-end="url(#ma-flash)"/>
+<line x1="295" y1="133" x2="306" y2="203" class="ln" marker-end="url(#m-flash)"/>
+<line x1="323" y1="204" x2="323" y2="133" class="ln" marker-end="url(#m-flash)"/>
+<text x="27" y="286" class="s">each n × n matrix goes up to HBM and comes back:</text>
+<text x="27" y="304">4 × 128 MiB of traffic for a single head</text>
+<text x="382" y="34" class="h">FlashAttention</text>
+<text x="382" y="52" class="s">tiles of the n × n matrices live and die on the chip</text>
+<text x="392" y="88" class="s" style="font-size:11px">Q, K, V, read in blocks</text>
+<rect x="392" y="96" width="24" height="10" rx="2" class="blue"/>
+<rect x="392" y="108" width="24" height="10" rx="2" class="k-blue"/>
+<rect x="392" y="120" width="24" height="10" rx="2" class="blue"/>
+<rect x="420" y="96" width="24" height="10" rx="2" class="blue"/>
+<rect x="420" y="108" width="24" height="10" rx="2" class="k-blue"/>
+<rect x="420" y="120" width="24" height="10" rx="2" class="blue"/>
+<rect x="448" y="96" width="24" height="10" rx="2" class="blue"/>
+<rect x="448" y="108" width="24" height="10" rx="2" class="k-blue"/>
+<rect x="448" y="120" width="24" height="10" rx="2" class="blue"/>
+<rect x="498" y="94" width="146" height="50" rx="3" class="box" style="fill:none;stroke:var(--text-muted);stroke-dasharray:4 4"/>
+<text x="571" y="115" class="s" text-anchor="middle">S and P</text>
+<text x="571" y="132" class="s" text-anchor="middle" style="font-size:11px">are never stored</text>
+<rect x="662" y="96" width="24" height="34" rx="3" class="green"/>
+<text x="674" y="118" class="s" text-anchor="middle">O</text>
+<rect x="434" y="206" width="216" height="30" rx="3" class="violet"/>
+<text x="542" y="225" class="s" text-anchor="middle">one tile: scores, then update ℓ and a</text>
+<line x1="432" y1="134" x2="470" y2="203" class="ln" marker-end="url(#m-flash)"/>
+<line x1="632" y1="204" x2="670" y2="133" class="ln" marker-end="url(#m-flash)"/>
+<path d="M520,204 C520,172 566,172 566,202" class="lnd" marker-end="url(#m-flash)"/>
+<text x="574" y="182" class="s" style="font-size:11px">next pair</text>
+<text x="382" y="286" class="s">only blocks of Q, K, V and O cross between them:</text>
+<text x="382" y="304">the n × n matrices never reach HBM</text>
+</svg>

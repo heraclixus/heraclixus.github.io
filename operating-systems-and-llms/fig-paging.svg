@@ -1,0 +1,102 @@
+<svg viewBox="0 0 720 362" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-paging" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-paging" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-paging" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<text x="40" y="22" class="t">BEFORE: ONE CONTIGUOUS SLAB PER REQUEST, SIZED FOR THE MAXIMUM LENGTH</text>
+<rect x="40" y="34" width="70" height="40" rx="0" class="k-amber"/>
+<text x="75" y="59" class="on-k" text-anchor="middle">A</text>
+<rect x="110" y="34" width="60" height="40" rx="0" class="amber"/>
+<rect x="170" y="34" width="130" height="40" rx="0" class="box" style="fill:url(#h-paging);stroke:var(--text-muted)"/>
+<rect x="300" y="34" width="60" height="40" rx="0" class="box" style="fill:none;stroke:var(--text-muted);stroke-dasharray:4 4"/>
+<rect x="360" y="34" width="40" height="40" rx="0" class="k-teal"/>
+<text x="380" y="59" class="on-k" text-anchor="middle">B</text>
+<rect x="400" y="34" width="40" height="40" rx="0" class="teal"/>
+<rect x="440" y="34" width="120" height="40" rx="0" class="box" style="fill:url(#h-paging);stroke:var(--text-muted)"/>
+<rect x="560" y="34" width="120" height="40" rx="0" class="box" style="fill:none;stroke:var(--text-muted);stroke-dasharray:4 4"/>
+<rect x="40" y="85" width="16" height="14" rx="2" class="k-amber"/>
+<text x="62" y="96" class="s">tokens so far</text>
+<rect x="170" y="85" width="16" height="14" rx="2" class="amber"/>
+<text x="192" y="96" class="s">reserved for future tokens</text>
+<rect x="370" y="85" width="16" height="14" rx="2" class="box" style="fill:url(#h-paging);stroke:var(--text-muted)"/>
+<text x="392" y="96" class="s">never used</text>
+<rect x="490" y="85" width="16" height="14" rx="2" class="box" style="fill:none;stroke:var(--text-muted);stroke-dasharray:4 4"/>
+<text x="512" y="96" class="s">free, but in scattered holes</text>
+<text x="40" y="124" class="s">A new request needing 150 slots must wait: 180 slots are free, but no single hole holds 150.</text>
+<text x="40" y="140" class="s">Measured in vLLM’s paper: only 20.4–38.2% of the KV memory held real token states.</text>
+<text x="40" y="172" class="t">AFTER: FIXED 16-TOKEN BLOCKS, MAPPED THROUGH A BLOCK TABLE (PAGEDATTENTION)</text>
+<text x="40" y="194" class="s">request A (logical)</text>
+<text x="40" y="258" class="s">request B (logical)</text>
+<rect x="40" y="202" width="54" height="28" rx="3" class="box"/>
+<rect x="40" y="202" width="54" height="28" rx="3" class="violet"/>
+<text x="67" y="221" class="mono" text-anchor="middle">A0</text>
+<rect x="100" y="202" width="54" height="28" rx="3" class="box"/>
+<rect x="100" y="202" width="54" height="28" rx="3" class="amber"/>
+<text x="127" y="221" class="mono" text-anchor="middle">A1</text>
+<rect x="160" y="202" width="54" height="28" rx="3" class="box"/>
+<rect x="160" y="202" width="27" height="28" rx="3" class="amber"/>
+<text x="187" y="221" class="mono" text-anchor="middle">A2</text>
+<rect x="40" y="266" width="54" height="28" rx="3" class="box"/>
+<rect x="40" y="266" width="54" height="28" rx="3" class="violet"/>
+<text x="67" y="285" class="mono" text-anchor="middle">B0</text>
+<rect x="100" y="266" width="54" height="28" rx="3" class="box"/>
+<rect x="100" y="266" width="18.9" height="28" rx="3" class="teal"/>
+<text x="127" y="285" class="mono" text-anchor="middle">B1</text>
+<text x="236" y="194" class="s">block table A</text>
+<text x="236" y="258" class="s">block table B</text>
+<rect x="236" y="200" width="80" height="16" rx="0" class="box"/>
+<text x="276" y="212" class="mono" text-anchor="middle">0 → 6</text>
+<rect x="236" y="216" width="80" height="16" rx="0" class="box"/>
+<text x="276" y="228" class="mono" text-anchor="middle">1 → 0</text>
+<rect x="236" y="232" width="80" height="16" rx="0" class="box"/>
+<text x="276" y="244" class="mono" text-anchor="middle">2 → 3</text>
+<rect x="236" y="264" width="80" height="16" rx="0" class="box"/>
+<text x="276" y="276" class="mono" text-anchor="middle">0 → 6</text>
+<rect x="236" y="280" width="80" height="16" rx="0" class="box"/>
+<text x="276" y="292" class="mono" text-anchor="middle">1 → 14</text>
+<text x="420" y="194" class="s">physical blocks in GPU memory</text>
+<rect x="420" y="214" width="42" height="24" rx="3" class="box"/>
+<rect x="420" y="214" width="42" height="24" rx="3" class="amber"/>
+<text x="458" y="233" class="s" text-anchor="end" style="font-size:9.5px">0</text>
+<rect x="468" y="214" width="42" height="24" rx="3" class="box"/>
+<text x="506" y="233" class="s" text-anchor="end" style="font-size:9.5px">1</text>
+<rect x="516" y="214" width="42" height="24" rx="3" class="box"/>
+<text x="554" y="233" class="s" text-anchor="end" style="font-size:9.5px">2</text>
+<rect x="564" y="214" width="42" height="24" rx="3" class="box"/>
+<rect x="564" y="214" width="21" height="24" rx="3" class="amber"/>
+<text x="602" y="233" class="s" text-anchor="end" style="font-size:9.5px">3</text>
+<rect x="612" y="214" width="42" height="24" rx="3" class="box"/>
+<text x="650" y="233" class="s" text-anchor="end" style="font-size:9.5px">4</text>
+<rect x="660" y="214" width="42" height="24" rx="3" class="box"/>
+<text x="698" y="233" class="s" text-anchor="end" style="font-size:9.5px">5</text>
+<rect x="420" y="246" width="42" height="24" rx="3" class="box"/>
+<rect x="420" y="246" width="42" height="24" rx="3" class="violet"/>
+<text x="458" y="265" class="s" text-anchor="end" style="font-size:9.5px">6</text>
+<rect x="468" y="246" width="42" height="24" rx="3" class="box"/>
+<text x="506" y="265" class="s" text-anchor="end" style="font-size:9.5px">7</text>
+<rect x="516" y="246" width="42" height="24" rx="3" class="box"/>
+<text x="554" y="265" class="s" text-anchor="end" style="font-size:9.5px">8</text>
+<rect x="564" y="246" width="42" height="24" rx="3" class="box"/>
+<text x="602" y="265" class="s" text-anchor="end" style="font-size:9.5px">9</text>
+<rect x="612" y="246" width="42" height="24" rx="3" class="box"/>
+<text x="650" y="265" class="s" text-anchor="end" style="font-size:9.5px">10</text>
+<rect x="660" y="246" width="42" height="24" rx="3" class="box"/>
+<text x="698" y="265" class="s" text-anchor="end" style="font-size:9.5px">11</text>
+<rect x="420" y="278" width="42" height="24" rx="3" class="box"/>
+<text x="458" y="297" class="s" text-anchor="end" style="font-size:9.5px">12</text>
+<rect x="468" y="278" width="42" height="24" rx="3" class="box"/>
+<text x="506" y="297" class="s" text-anchor="end" style="font-size:9.5px">13</text>
+<rect x="516" y="278" width="42" height="24" rx="3" class="box"/>
+<rect x="516" y="278" width="14.7" height="24" rx="3" class="teal"/>
+<text x="554" y="297" class="s" text-anchor="end" style="font-size:9.5px">14</text>
+<rect x="564" y="278" width="42" height="24" rx="3" class="box"/>
+<text x="602" y="297" class="s" text-anchor="end" style="font-size:9.5px">15</text>
+<rect x="612" y="278" width="42" height="24" rx="3" class="box"/>
+<text x="650" y="297" class="s" text-anchor="end" style="font-size:9.5px">16</text>
+<rect x="660" y="278" width="42" height="24" rx="3" class="box"/>
+<text x="698" y="297" class="s" text-anchor="end" style="font-size:9.5px">17</text>
+<path d="M318,208 C368,208 372,258.0 417,258.0" class="ln st-violet" marker-end="url(#m-paging)"/>
+<path d="M318,224 C368,224 372,226.0 417,226.0" class="ln st-amber" marker-end="url(#m-paging)"/>
+<path d="M318,272 C368,272 372,258.0 417,258.0" class="ln st-violet" marker-end="url(#m-paging)"/>
+<path d="M318,240 C352,240 356,205 392,205 L585.0,205 L585.0,211" class="ln st-amber" marker-end="url(#m-paging)"/>
+<path d="M318,288 C352,288 356,316 392,316 L537.0,316 L537.0,305" class="ln st-teal" marker-end="url(#m-paging)"/>
+<text x="40" y="338" class="s">Block 6 holds the shared prompt once (reference count 2) and is copied only on write;</text>
+<text x="40" y="354" class="s">waste is at most one partly filled block per request, and 96.3% of slots hold real data.</text>
+</svg>

@@ -1,0 +1,151 @@
+<svg viewBox="0 0 720 470" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-parallel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-parallel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-parallel" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<rect x="15" y="20" width="220" height="210" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<text x="27" y="42" class="h">Data parallel</text>
+<text x="27" y="60" class="s">copies the model; splits the batch</text>
+<rect x="252" y="20" width="220" height="210" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<text x="264" y="42" class="h">Tensor parallel</text>
+<text x="264" y="60" class="s">splits each weight matrix</text>
+<rect x="489" y="20" width="220" height="210" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<text x="501" y="42" class="h">Pipeline parallel</text>
+<text x="501" y="60" class="s">splits the stack of layers</text>
+<rect x="15" y="250" width="220" height="210" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<text x="27" y="272" class="h">ZeRO</text>
+<text x="27" y="290" class="s">shards the training state</text>
+<rect x="252" y="250" width="220" height="210" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<text x="264" y="272" class="h">Expert parallel</text>
+<text x="264" y="290" class="s">spreads the experts of an MoE</text>
+<rect x="489" y="250" width="220" height="210" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<text x="501" y="272" class="h">Sequence (ring) parallel</text>
+<text x="501" y="290" class="s">splits a long sequence</text>
+<rect x="31" y="74" width="40" height="84" rx="4" class="box"/>
+<rect x="36" y="80" width="30" height="15" rx="2" class="blue"/>
+<rect x="36" y="99" width="30" height="15" rx="2" class="blue"/>
+<rect x="36" y="118" width="30" height="15" rx="2" class="blue"/>
+<rect x="36" y="137" width="30" height="15" rx="2" class="blue"/>
+<rect x="36" y="166" width="30" height="16" rx="2" class="blue"/>
+<text x="51" y="178" class="s" text-anchor="middle" style="font-size:10px">d1</text>
+<rect x="81" y="74" width="40" height="84" rx="4" class="box"/>
+<rect x="86" y="80" width="30" height="15" rx="2" class="blue"/>
+<rect x="86" y="99" width="30" height="15" rx="2" class="blue"/>
+<rect x="86" y="118" width="30" height="15" rx="2" class="blue"/>
+<rect x="86" y="137" width="30" height="15" rx="2" class="blue"/>
+<rect x="86" y="166" width="30" height="16" rx="2" class="amber"/>
+<text x="101" y="178" class="s" text-anchor="middle" style="font-size:10px">d2</text>
+<rect x="131" y="74" width="40" height="84" rx="4" class="box"/>
+<rect x="136" y="80" width="30" height="15" rx="2" class="blue"/>
+<rect x="136" y="99" width="30" height="15" rx="2" class="blue"/>
+<rect x="136" y="118" width="30" height="15" rx="2" class="blue"/>
+<rect x="136" y="137" width="30" height="15" rx="2" class="blue"/>
+<rect x="136" y="166" width="30" height="16" rx="2" class="green"/>
+<text x="151" y="178" class="s" text-anchor="middle" style="font-size:10px">d3</text>
+<rect x="181" y="74" width="40" height="84" rx="4" class="box"/>
+<rect x="186" y="80" width="30" height="15" rx="2" class="blue"/>
+<rect x="186" y="99" width="30" height="15" rx="2" class="blue"/>
+<rect x="186" y="118" width="30" height="15" rx="2" class="blue"/>
+<rect x="186" y="137" width="30" height="15" rx="2" class="blue"/>
+<rect x="186" y="166" width="30" height="16" rx="2" class="violet"/>
+<text x="201" y="178" class="s" text-anchor="middle" style="font-size:10px">d4</text>
+<path d="M51,198 L201,198" class="lna" marker-end="url(#ma-parallel)"/>
+<text x="125" y="218" class="s" text-anchor="middle">all-reduce the gradients</text>
+<rect x="282" y="78" width="38" height="44" rx="2" class="blue"/>
+<rect x="322" y="78" width="38" height="44" rx="2" class="amber"/>
+<rect x="362" y="78" width="38" height="44" rx="2" class="green"/>
+<rect x="402" y="78" width="38" height="44" rx="2" class="violet"/>
+<text x="276" y="105" class="s" text-anchor="end">L1</text>
+<rect x="282" y="136" width="38" height="44" rx="2" class="blue"/>
+<rect x="322" y="136" width="38" height="44" rx="2" class="amber"/>
+<rect x="362" y="136" width="38" height="44" rx="2" class="green"/>
+<rect x="402" y="136" width="38" height="44" rx="2" class="violet"/>
+<text x="276" y="163" class="s" text-anchor="end">L2</text>
+<text x="362" y="206" class="s" text-anchor="middle">each GPU holds one stripe;</text>
+<text x="362" y="222" class="s" text-anchor="middle">all-reduce inside every layer</text>
+<rect x="503" y="74" width="42" height="40" rx="4" class="blue"/>
+<text x="524" y="99" class="s" text-anchor="middle" style="font-size:10.5px">L1–2</text>
+<line x1="546" y1="94" x2="552" y2="94" class="ln" marker-end="url(#m-parallel)"/>
+<rect x="553" y="74" width="42" height="40" rx="4" class="amber"/>
+<text x="574" y="99" class="s" text-anchor="middle" style="font-size:10.5px">L3–4</text>
+<line x1="596" y1="94" x2="602" y2="94" class="ln" marker-end="url(#m-parallel)"/>
+<rect x="603" y="74" width="42" height="40" rx="4" class="green"/>
+<text x="624" y="99" class="s" text-anchor="middle" style="font-size:10.5px">L5–6</text>
+<line x1="646" y1="94" x2="652" y2="94" class="ln" marker-end="url(#m-parallel)"/>
+<rect x="653" y="74" width="42" height="40" rx="4" class="violet"/>
+<text x="674" y="99" class="s" text-anchor="middle" style="font-size:10.5px">L7–8</text>
+<rect x="519" y="128" width="22" height="12" rx="2" class="blue"/>
+<rect x="543" y="128" width="22" height="12" rx="2" class="blue"/>
+<rect x="567" y="128" width="22" height="12" rx="2" class="blue"/>
+<rect x="591" y="128" width="22" height="12" rx="2" class="blue"/>
+<text x="513" y="138" class="s" text-anchor="end" style="font-size:10px">1</text>
+<rect x="543" y="143" width="22" height="12" rx="2" class="amber"/>
+<rect x="567" y="143" width="22" height="12" rx="2" class="amber"/>
+<rect x="591" y="143" width="22" height="12" rx="2" class="amber"/>
+<rect x="615" y="143" width="22" height="12" rx="2" class="amber"/>
+<text x="513" y="153" class="s" text-anchor="end" style="font-size:10px">2</text>
+<rect x="567" y="158" width="22" height="12" rx="2" class="green"/>
+<rect x="591" y="158" width="22" height="12" rx="2" class="green"/>
+<rect x="615" y="158" width="22" height="12" rx="2" class="green"/>
+<rect x="639" y="158" width="22" height="12" rx="2" class="green"/>
+<text x="513" y="168" class="s" text-anchor="end" style="font-size:10px">3</text>
+<rect x="591" y="173" width="22" height="12" rx="2" class="violet"/>
+<rect x="615" y="173" width="22" height="12" rx="2" class="violet"/>
+<rect x="639" y="173" width="22" height="12" rx="2" class="violet"/>
+<rect x="663" y="173" width="22" height="12" rx="2" class="violet"/>
+<text x="513" y="183" class="s" text-anchor="end" style="font-size:10px">4</text>
+<path d="M519,140 L519,188 L591,188 Z" class="box" style="fill:url(#h-parallel);stroke:none"/>
+<text x="599" y="218" class="s" text-anchor="middle">more micro-batches shrink the bubble</text>
+<rect x="31" y="304" width="40" height="104" rx="4" class="box"/>
+<rect x="36" y="310" width="30" height="20" rx="2" class="blue"/>
+<rect x="36" y="334" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<rect x="36" y="358" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<rect x="36" y="382" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<text x="51" y="422" class="s" text-anchor="middle" style="font-size:10px">GPU 0</text>
+<rect x="81" y="304" width="40" height="104" rx="4" class="box"/>
+<rect x="86" y="310" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<rect x="86" y="334" width="30" height="20" rx="2" class="amber"/>
+<rect x="86" y="358" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<rect x="86" y="382" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<text x="101" y="422" class="s" text-anchor="middle" style="font-size:10px">GPU 1</text>
+<rect x="131" y="304" width="40" height="104" rx="4" class="box"/>
+<rect x="136" y="310" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<rect x="136" y="334" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<rect x="136" y="358" width="30" height="20" rx="2" class="green"/>
+<rect x="136" y="382" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<text x="151" y="422" class="s" text-anchor="middle" style="font-size:10px">GPU 2</text>
+<rect x="181" y="304" width="40" height="104" rx="4" class="box"/>
+<rect x="186" y="310" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<rect x="186" y="334" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<rect x="186" y="358" width="30" height="20" rx="2" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<rect x="186" y="382" width="30" height="20" rx="2" class="violet"/>
+<text x="201" y="422" class="s" text-anchor="middle" style="font-size:10px">GPU 3</text>
+<text x="125" y="446" class="s" text-anchor="middle">each holds ¼; gathered on demand</text>
+<rect x="322" y="302" width="80" height="26" rx="4" class="red"/>
+<text x="362" y="320" text-anchor="middle">router</text>
+<path d="M362,330 L287,366" class="ln" marker-end="url(#m-parallel)"/>
+<rect x="266" y="370" width="42" height="40" rx="4" class="blue"/>
+<text x="287" y="395" text-anchor="middle">E1</text>
+<path d="M362,330 L337,366" class="ln" marker-end="url(#m-parallel)"/>
+<rect x="316" y="370" width="42" height="40" rx="4" class="amber"/>
+<text x="337" y="395" text-anchor="middle">E2</text>
+<path d="M362,330 L387,366" class="ln" marker-end="url(#m-parallel)"/>
+<rect x="366" y="370" width="42" height="40" rx="4" class="green"/>
+<text x="387" y="395" text-anchor="middle">E3</text>
+<path d="M362,330 L437,366" class="ln" marker-end="url(#m-parallel)"/>
+<rect x="416" y="370" width="42" height="40" rx="4" class="violet"/>
+<text x="437" y="395" text-anchor="middle">E4</text>
+<text x="362" y="432" class="s" text-anchor="middle">tokens go to their experts</text>
+<text x="362" y="448" class="s" text-anchor="middle">and back: all-to-all</text>
+<rect x="577" y="302" width="44" height="28" rx="4" class="blue"/>
+<text x="599" y="321" class="mono" text-anchor="middle">Q1</text>
+<path d="M623.9,322.4 A52,52 0 0 1 644.6,343.1" class="lna" marker-end="url(#ma-parallel)"/>
+<rect x="629" y="354" width="44" height="28" rx="4" class="amber"/>
+<text x="651" y="373" class="mono" text-anchor="middle">Q2</text>
+<path d="M644.6,392.9 A52,52 0 0 1 623.9,413.6" class="lna" marker-end="url(#ma-parallel)"/>
+<rect x="577" y="406" width="44" height="28" rx="4" class="green"/>
+<text x="599" y="425" class="mono" text-anchor="middle">Q3</text>
+<path d="M574.1,413.6 A52,52 0 0 1 553.4,392.9" class="lna" marker-end="url(#ma-parallel)"/>
+<rect x="525" y="354" width="44" height="28" rx="4" class="violet"/>
+<text x="547" y="373" class="mono" text-anchor="middle">Q4</text>
+<path d="M553.4,343.1 A52,52 0 0 1 574.1,322.4" class="lna" marker-end="url(#ma-parallel)"/>
+<text x="599" y="372" class="s" text-anchor="middle">KV blocks</text>
+<text x="599" y="450" class="s" text-anchor="middle">pass around the ring</text>
+</svg>
