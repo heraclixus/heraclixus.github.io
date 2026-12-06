@@ -1,0 +1,50 @@
+<svg viewBox="0 0 720 420" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-agentos" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-agentos" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-agentos" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<text x="20" y="22" class="t">CONTEXT WINDOW = RAM</text>
+<rect x="20" y="32" width="210" height="34" rx="3" class="amber"/>
+<text x="125" y="54" text-anchor="middle">system prompt</text>
+<rect x="20" y="70" width="210" height="34" rx="3" class="amber"/>
+<text x="125" y="92" text-anchor="middle">tool definitions</text>
+<rect x="20" y="108" width="210" height="34" rx="3" class="green"/>
+<text x="125" y="130" text-anchor="middle">notes and memory</text>
+<rect x="20" y="146" width="210" height="70" rx="3" class="blue"/>
+<text x="125" y="186" text-anchor="middle">conversation so far</text>
+<rect x="20" y="220" width="210" height="46" rx="3" class="teal"/>
+<text x="125" y="248" text-anchor="middle">tool results</text>
+<text x="125" y="284" class="s" text-anchor="middle">fills up, so it is compacted</text>
+<text x="310" y="22" class="t">PROCESSOR</text>
+<rect x="280" y="120" width="150" height="64" rx="6" class="violet"/>
+<text x="355" y="148" class="h" text-anchor="middle">LLM</text>
+<text x="355" y="168" class="s" text-anchor="middle">reads, then emits</text>
+<line x1="232" y1="152" x2="276" y2="152" class="ln" marker-end="url(#m-agentos)"/>
+<text x="480" y="22" class="t">HOST = KERNEL</text>
+<rect x="470" y="32" width="232" height="196" rx="6" class="box"/>
+<rect x="486" y="62" width="200" height="40" rx="6" class="red"/>
+<text x="586" y="87" text-anchor="middle">② permission check</text>
+<rect x="486" y="118" width="200" height="40" rx="6" class="teal"/>
+<text x="586" y="143" text-anchor="middle">③ run in a sandbox</text>
+<rect x="486" y="174" width="200" height="40" rx="6" class="box" style="fill:var(--bg);stroke:var(--rule)"/>
+<text x="586" y="199" text-anchor="middle">log every event</text>
+<path d="M432,140 C452,140 452,82 482,82" class="ln" marker-end="url(#m-agentos)"/>
+<text x="437" y="112">①</text>
+<text x="282" y="210" class="s">① tool_use: the trap</text>
+<text x="470" y="326" class="t">MCP SERVERS = DEVICE DRIVERS</text>
+<rect x="470" y="272" width="54" height="36" rx="6" class="green"/>
+<text x="497" y="295" class="s" text-anchor="middle">files</text>
+<rect x="529" y="272" width="54" height="36" rx="6" class="green"/>
+<text x="556" y="295" class="s" text-anchor="middle">browser</text>
+<rect x="588" y="272" width="54" height="36" rx="6" class="green"/>
+<text x="615" y="295" class="s" text-anchor="middle">database</text>
+<rect x="647" y="272" width="54" height="36" rx="6" class="green"/>
+<text x="674" y="295" class="s" text-anchor="middle">email</text>
+<line x1="586" y1="230" x2="586" y2="268" class="ln" marker-end="url(#m-agentos)"/>
+<path d="M468,224 C400,240 320,243.0 236,243.0" class="lna" marker-end="url(#ma-agentos)"/>
+<text x="250" y="290" class="c-red" style="font-size:13px">④ tool_result: return from the trap</text>
+<text x="20" y="368" class="t">DISK</text>
+<rect x="20" y="376" width="210" height="36" rx="6" class="green"/>
+<text x="125" y="399" class="s" text-anchor="middle">session log · files · vector store</text>
+<path d="M60,316 L60,372" class="ln" marker-end="url(#m-agentos)"/>
+<text x="66" y="350" class="s">compact, write out</text>
+<path d="M200,372 L200,316" class="ln" marker-end="url(#m-agentos)"/>
+<text x="207" y="350" class="s">retrieve, by a tool call</text>
+</svg>

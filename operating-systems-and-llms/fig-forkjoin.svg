@@ -1,0 +1,36 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-forkjoin" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-forkjoin" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-forkjoin" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<rect x="20" y="120" width="150" height="56" rx="6" class="violet"/>
+<text x="95" y="144" text-anchor="middle">lead agent</text>
+<text x="95" y="162" class="s" text-anchor="middle">plans and forks</text>
+<rect x="250" y="40" width="170" height="50" rx="6" class="blue"/>
+<text x="335" y="62" text-anchor="middle">sub-agent 1</text>
+<text x="335" y="80" class="s" text-anchor="middle">its own context window</text>
+<path d="M172,148 C210,148 210,65 246,65" class="ln" marker-end="url(#m-forkjoin)"/>
+<rect x="430" y="58" width="75" height="14" rx="3" class="amber"/>
+<rect x="250" y="122" width="170" height="50" rx="6" class="blue"/>
+<text x="335" y="144" text-anchor="middle">sub-agent 2</text>
+<text x="335" y="162" class="s" text-anchor="middle">its own context window</text>
+<path d="M172,148 C210,148 210,147 246,147" class="ln" marker-end="url(#m-forkjoin)"/>
+<rect x="430" y="140" width="60" height="14" rx="3" class="amber"/>
+<rect x="250" y="204" width="170" height="50" rx="6" class="blue"/>
+<text x="335" y="226" text-anchor="middle">sub-agent 3</text>
+<text x="335" y="244" class="s" text-anchor="middle">its own context window</text>
+<path d="M172,148 C210,148 210,229 246,229" class="ln" marker-end="url(#m-forkjoin)"/>
+<rect x="430" y="222" width="115" height="14" rx="3" class="red"/>
+<text x="430" y="30" class="s">time spent working</text>
+<line x1="548" y1="30" x2="548" y2="270" class="lnd"/>
+<text x="556" y="286" class="s">the join waits</text>
+<text x="556" y="302" class="s">for the slowest</text>
+<rect x="590" y="120" width="112" height="56" rx="6" class="violet"/>
+<text x="646" y="144" text-anchor="middle">synthesis</text>
+<text x="646" y="162" class="s" text-anchor="middle">by the lead</text>
+<path d="M507.0,65 C560,65 560,148 586,148" class="ln" marker-end="url(#m-forkjoin)"/>
+<path d="M492.0,147 C560,147 560,148 586,148" class="ln" marker-end="url(#m-forkjoin)"/>
+<path d="M547.0,229 C565.0,229 560,148 586,148" class="ln" marker-end="url(#m-forkjoin)"/>
+<text x="250" y="294" class="s">each returns a condensed summary</text>
+<rect x="20" y="220" width="150" height="48" rx="6" class="green"/>
+<text x="95" y="241" text-anchor="middle">shared files</text>
+<text x="95" y="258" class="s" text-anchor="middle">full results by reference</text>
+<path d="M248,240 L176,244" class="lnd" marker-end="url(#m-forkjoin)"/>
+</svg>
