@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 326" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-protect" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-protect" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-protect" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<rect x="15" y="12" width="335" height="304" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<rect x="370" y="12" width="335" height="304" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<text x="27" y="34" class="h">The confused deputy</text>
+<text x="27" y="52" class="s">Hardy’s compiler on a time-sharing system</text>
+<rect x="30" y="72" width="140" height="50" rx="4" class="blue"/>
+<text x="100" y="93" text-anchor="middle">user</text>
+<text x="100" y="111" class="s" text-anchor="middle" style="font-size:11px">may not write in SYSX</text>
+<rect x="200" y="72" width="135" height="50" rx="4" class="violet"/>
+<text x="267" y="93" text-anchor="middle">compiler</text>
+<text x="267" y="111" class="s" text-anchor="middle" style="font-size:11px">may write in SYSX</text>
+<line x1="172" y1="97" x2="197" y2="97" class="ln" marker-end="url(#m-protect)"/>
+<text x="30" y="144" class="s">asks: compile my program and</text>
+<text x="30" y="160" class="s">put the debug output in</text>
+<text x="30" y="176" class="mono">(SYSX)BILL</text>
+<line x1="267" y1="124" x2="267" y2="163" class="lna" marker-end="url(#ma-protect)"/>
+<rect x="200" y="166" width="135" height="50" rx="4" class="red"/>
+<text x="267" y="187" class="mono" text-anchor="middle">(SYSX)BILL</text>
+<text x="267" y="205" class="s" text-anchor="middle" style="font-size:11px">billing records</text>
+<text x="267" y="234" class="c-red" text-anchor="middle" style="font-size:12px">overwritten</text>
+<text x="27" y="262" class="s">the compiler used its own authority</text>
+<text x="27" y="278" class="s">for the user’s request; the fix, a capability,</text>
+<text x="27" y="294" class="s">passes the right along with the name</text>
+<text x="382" y="34" class="h">Code injection and the NX bit</text>
+<text x="382" y="52" class="s">a buffer overflow on the stack</text>
+<rect x="385" y="68" width="305" height="32" rx="4" class="blue"/>
+<text x="537" y="89" text-anchor="middle">code page: read and execute</text>
+<rect x="385" y="112" width="305" height="116" rx="4" class="amber"/>
+<text x="397" y="130" class="s">stack page: read and write, marked NX</text>
+<rect x="397" y="142" width="38" height="30" rx="0" class="box" style="fill:url(#h-protect);stroke:var(--s-red)"/>
+<rect x="437" y="142" width="38" height="30" rx="0" class="box" style="fill:url(#h-protect);stroke:var(--s-red)"/>
+<rect x="477" y="142" width="38" height="30" rx="0" class="box" style="fill:url(#h-protect);stroke:var(--s-red)"/>
+<rect x="517" y="142" width="38" height="30" rx="0" class="box" style="fill:url(#h-protect);stroke:var(--s-red)"/>
+<rect x="557" y="142" width="121" height="30" rx="0" class="red"/>
+<text x="617" y="162" class="s" text-anchor="middle">return address</text>
+<path d="M617,175 C617,194 437,194 437,178" class="lna" marker-end="url(#ma-protect)"/>
+<text x="397" y="216" class="s">attacker’s bytes</text>
+<text x="617" y="216" class="s" text-anchor="middle">now points back</text>
+<rect x="385" y="240" width="305" height="32" rx="4" class="red"/>
+<text x="537" y="261" text-anchor="middle">on return the CPU jumps there: NX fault</text>
+<text x="382" y="294" class="s">the injected bytes stay data and never run</text>
+</svg>
