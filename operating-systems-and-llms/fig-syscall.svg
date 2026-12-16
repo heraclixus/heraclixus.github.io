@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 318" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-syscall" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-syscall" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-syscall" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<rect x="20" y="34" width="680" height="100" rx="6" class="box"/>
+<text x="32" y="54" class="t">USER MODE</text>
+<rect x="20" y="178" width="680" height="100" rx="6" class="box"/>
+<text x="32" y="198" class="t">KERNEL MODE</text>
+<line x1="20" y1="156" x2="700" y2="156" class="lnd"/>
+<text x="250" y="150" class="s">privilege boundary, enforced by the CPU</text>
+<rect x="40" y="64" width="210" height="60" rx="4" class="blue"/>
+<text x="145" y="86" class="mono" text-anchor="middle">read(fd, buf, n)</text>
+<text x="145" y="104" class="s" text-anchor="middle">call number and arguments</text>
+<text x="145" y="118" class="s" text-anchor="middle" style="font-size:11px">in agreed registers: the ABI</text>
+<rect x="480" y="64" width="200" height="60" rx="4" class="blue"/>
+<text x="580" y="90" text-anchor="middle">program resumes</text>
+<text x="580" y="108" class="s" text-anchor="middle">with the result</text>
+<rect x="40" y="208" width="150" height="56" rx="4" class="box"/>
+<text x="115" y="230" text-anchor="middle">trap table</text>
+<text x="115" y="248" class="s" text-anchor="middle">handlers set at boot</text>
+<rect x="214" y="208" width="210" height="56" rx="4" class="red"/>
+<text x="330" y="230" text-anchor="middle">check the arguments</text>
+<text x="330" y="248" class="s" text-anchor="middle">is fd open? is buf the caller’s?</text>
+<rect x="448" y="208" width="232" height="56" rx="4" class="teal"/>
+<text x="574" y="230" text-anchor="middle">perform the operation</text>
+<text x="574" y="248" class="s" text-anchor="middle">often through a device driver</text>
+<line x1="200" y1="127" x2="172" y2="205" class="lna" marker-end="url(#ma-syscall)"/>
+<circle cx="206" cy="172" r="8" style="fill:var(--accent)"/>
+<text x="206" y="176" class="on-k" text-anchor="middle" style="font-size:11px">1</text>
+<line x1="192" y1="236" x2="211" y2="236" class="ln" marker-end="url(#m-syscall)"/>
+<line x1="426" y1="236" x2="445" y2="236" class="ln" marker-end="url(#m-syscall)"/>
+<line x1="600" y1="206" x2="600" y2="127" class="lna" marker-end="url(#ma-syscall)"/>
+<circle cx="614" cy="168" r="8" style="fill:var(--accent)"/>
+<text x="614" y="172" class="on-k" text-anchor="middle" style="font-size:11px">4</text>
+<circle cx="230" cy="220" r="8" style="fill:var(--accent)"/>
+<text x="230" y="224" class="on-k" text-anchor="middle" style="font-size:11px">2</text>
+<circle cx="464" cy="220" r="8" style="fill:var(--accent)"/>
+<text x="464" y="224" class="on-k" text-anchor="middle" style="font-size:11px">3</text>
+<circle cx="32" cy="300" r="8" style="fill:var(--accent)"/>
+<text x="32" y="304" class="on-k" text-anchor="middle" style="font-size:11px">1</text>
+<text x="45" y="304" class="s">trap: enter the kernel at a fixed point, raising privilege</text>
+<circle cx="390" cy="300" r="8" style="fill:var(--accent)"/>
+<text x="390" y="304" class="on-k" text-anchor="middle" style="font-size:11px">4</text>
+<text x="403" y="304" class="s">return-from-trap: lower privilege, resume</text>
+</svg>

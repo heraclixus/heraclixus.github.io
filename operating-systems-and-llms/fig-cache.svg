@@ -1,0 +1,174 @@
+<svg viewBox="0 0 720 352" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-cache" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-cache" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-cache" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<text x="20" y="22" class="t">REPLACEMENT: A CACHE OF THREE SLOTS, A LOOP OVER FOUR BLOCKS</text>
+<text x="20" y="56" class="s">references</text>
+<rect x="154" y="38" width="40" height="26" rx="3" class="box"/>
+<text x="174" y="56" class="mono" text-anchor="middle">A</text>
+<rect x="202" y="38" width="40" height="26" rx="3" class="box"/>
+<text x="222" y="56" class="mono" text-anchor="middle">B</text>
+<rect x="250" y="38" width="40" height="26" rx="3" class="box"/>
+<text x="270" y="56" class="mono" text-anchor="middle">C</text>
+<rect x="298" y="38" width="40" height="26" rx="3" class="box"/>
+<text x="318" y="56" class="mono" text-anchor="middle">D</text>
+<rect x="346" y="38" width="40" height="26" rx="3" class="box"/>
+<text x="366" y="56" class="mono" text-anchor="middle">A</text>
+<rect x="394" y="38" width="40" height="26" rx="3" class="box"/>
+<text x="414" y="56" class="mono" text-anchor="middle">B</text>
+<rect x="442" y="38" width="40" height="26" rx="3" class="box"/>
+<text x="462" y="56" class="mono" text-anchor="middle">C</text>
+<rect x="490" y="38" width="40" height="26" rx="3" class="box"/>
+<text x="510" y="56" class="mono" text-anchor="middle">D</text>
+<rect x="538" y="38" width="40" height="26" rx="3" class="box"/>
+<text x="558" y="56" class="mono" text-anchor="middle">A</text>
+<rect x="586" y="38" width="40" height="26" rx="3" class="box"/>
+<text x="606" y="56" class="mono" text-anchor="middle">B</text>
+<text x="20" y="92" class="h">MIN (Belady)</text>
+<text x="20" y="112" class="s">evicts the block</text>
+<text x="20" y="128" class="s">needed furthest</text>
+<text x="20" y="144" class="s">in the future</text>
+<rect x="154" y="76" width="40" height="24" rx="3" class="red"/>
+<text x="174" y="93" class="mono" text-anchor="middle">A</text>
+<rect x="154" y="102" width="40" height="24" rx="3" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<rect x="154" y="128" width="40" height="24" rx="3" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<text x="174" y="172" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="202" y="76" width="40" height="24" rx="3" class="box"/>
+<text x="222" y="93" class="mono" text-anchor="middle">A</text>
+<rect x="202" y="102" width="40" height="24" rx="3" class="red"/>
+<text x="222" y="119" class="mono" text-anchor="middle">B</text>
+<rect x="202" y="128" width="40" height="24" rx="3" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<text x="222" y="172" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="250" y="76" width="40" height="24" rx="3" class="box"/>
+<text x="270" y="93" class="mono" text-anchor="middle">A</text>
+<rect x="250" y="102" width="40" height="24" rx="3" class="box"/>
+<text x="270" y="119" class="mono" text-anchor="middle">B</text>
+<rect x="250" y="128" width="40" height="24" rx="3" class="red"/>
+<text x="270" y="145" class="mono" text-anchor="middle">C</text>
+<text x="270" y="172" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="298" y="76" width="40" height="24" rx="3" class="box"/>
+<text x="318" y="93" class="mono" text-anchor="middle">A</text>
+<rect x="298" y="102" width="40" height="24" rx="3" class="box"/>
+<text x="318" y="119" class="mono" text-anchor="middle">B</text>
+<rect x="298" y="128" width="40" height="24" rx="3" class="red"/>
+<text x="318" y="145" class="mono" text-anchor="middle">D</text>
+<text x="318" y="172" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="346" y="76" width="40" height="24" rx="3" class="green"/>
+<text x="366" y="93" class="mono" text-anchor="middle">A</text>
+<rect x="346" y="102" width="40" height="24" rx="3" class="box"/>
+<text x="366" y="119" class="mono" text-anchor="middle">B</text>
+<rect x="346" y="128" width="40" height="24" rx="3" class="box"/>
+<text x="366" y="145" class="mono" text-anchor="middle">D</text>
+<text x="366" y="172" class="c-green" text-anchor="middle" style="font-size:11.5px">hit</text>
+<rect x="394" y="76" width="40" height="24" rx="3" class="box"/>
+<text x="414" y="93" class="mono" text-anchor="middle">A</text>
+<rect x="394" y="102" width="40" height="24" rx="3" class="green"/>
+<text x="414" y="119" class="mono" text-anchor="middle">B</text>
+<rect x="394" y="128" width="40" height="24" rx="3" class="box"/>
+<text x="414" y="145" class="mono" text-anchor="middle">D</text>
+<text x="414" y="172" class="c-green" text-anchor="middle" style="font-size:11.5px">hit</text>
+<rect x="442" y="76" width="40" height="24" rx="3" class="box"/>
+<text x="462" y="93" class="mono" text-anchor="middle">A</text>
+<rect x="442" y="102" width="40" height="24" rx="3" class="red"/>
+<text x="462" y="119" class="mono" text-anchor="middle">C</text>
+<rect x="442" y="128" width="40" height="24" rx="3" class="box"/>
+<text x="462" y="145" class="mono" text-anchor="middle">D</text>
+<text x="462" y="172" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="490" y="76" width="40" height="24" rx="3" class="box"/>
+<text x="510" y="93" class="mono" text-anchor="middle">A</text>
+<rect x="490" y="102" width="40" height="24" rx="3" class="box"/>
+<text x="510" y="119" class="mono" text-anchor="middle">C</text>
+<rect x="490" y="128" width="40" height="24" rx="3" class="green"/>
+<text x="510" y="145" class="mono" text-anchor="middle">D</text>
+<text x="510" y="172" class="c-green" text-anchor="middle" style="font-size:11.5px">hit</text>
+<rect x="538" y="76" width="40" height="24" rx="3" class="green"/>
+<text x="558" y="93" class="mono" text-anchor="middle">A</text>
+<rect x="538" y="102" width="40" height="24" rx="3" class="box"/>
+<text x="558" y="119" class="mono" text-anchor="middle">C</text>
+<rect x="538" y="128" width="40" height="24" rx="3" class="box"/>
+<text x="558" y="145" class="mono" text-anchor="middle">D</text>
+<text x="558" y="172" class="c-green" text-anchor="middle" style="font-size:11.5px">hit</text>
+<rect x="586" y="76" width="40" height="24" rx="3" class="red"/>
+<text x="606" y="93" class="mono" text-anchor="middle">B</text>
+<rect x="586" y="102" width="40" height="24" rx="3" class="box"/>
+<text x="606" y="119" class="mono" text-anchor="middle">C</text>
+<rect x="586" y="128" width="40" height="24" rx="3" class="box"/>
+<text x="606" y="145" class="mono" text-anchor="middle">D</text>
+<text x="606" y="172" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<text x="676" y="118" class="h" text-anchor="middle" style="font-size:24px">6</text>
+<text x="676" y="136" class="s" text-anchor="middle">misses</text>
+<text x="154" y="194" class="s">at D, MIN evicts C, needed furthest away, so the next A and B are hits</text>
+<text x="20" y="230" class="h">LRU</text>
+<text x="20" y="250" class="s">evicts the block</text>
+<text x="20" y="266" class="s">used least</text>
+<text x="20" y="282" class="s">recently</text>
+<rect x="154" y="214" width="40" height="24" rx="3" class="red"/>
+<text x="174" y="231" class="mono" text-anchor="middle">A</text>
+<rect x="154" y="240" width="40" height="24" rx="3" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<rect x="154" y="266" width="40" height="24" rx="3" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<text x="174" y="310" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="202" y="214" width="40" height="24" rx="3" class="box"/>
+<text x="222" y="231" class="mono" text-anchor="middle">A</text>
+<rect x="202" y="240" width="40" height="24" rx="3" class="red"/>
+<text x="222" y="257" class="mono" text-anchor="middle">B</text>
+<rect x="202" y="266" width="40" height="24" rx="3" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:3 3"/>
+<text x="222" y="310" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="250" y="214" width="40" height="24" rx="3" class="box"/>
+<text x="270" y="231" class="mono" text-anchor="middle">A</text>
+<rect x="250" y="240" width="40" height="24" rx="3" class="box"/>
+<text x="270" y="257" class="mono" text-anchor="middle">B</text>
+<rect x="250" y="266" width="40" height="24" rx="3" class="red"/>
+<text x="270" y="283" class="mono" text-anchor="middle">C</text>
+<text x="270" y="310" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="298" y="214" width="40" height="24" rx="3" class="red"/>
+<text x="318" y="231" class="mono" text-anchor="middle">D</text>
+<rect x="298" y="240" width="40" height="24" rx="3" class="box"/>
+<text x="318" y="257" class="mono" text-anchor="middle">B</text>
+<rect x="298" y="266" width="40" height="24" rx="3" class="box"/>
+<text x="318" y="283" class="mono" text-anchor="middle">C</text>
+<text x="318" y="310" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="346" y="214" width="40" height="24" rx="3" class="box"/>
+<text x="366" y="231" class="mono" text-anchor="middle">D</text>
+<rect x="346" y="240" width="40" height="24" rx="3" class="red"/>
+<text x="366" y="257" class="mono" text-anchor="middle">A</text>
+<rect x="346" y="266" width="40" height="24" rx="3" class="box"/>
+<text x="366" y="283" class="mono" text-anchor="middle">C</text>
+<text x="366" y="310" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="394" y="214" width="40" height="24" rx="3" class="box"/>
+<text x="414" y="231" class="mono" text-anchor="middle">D</text>
+<rect x="394" y="240" width="40" height="24" rx="3" class="box"/>
+<text x="414" y="257" class="mono" text-anchor="middle">A</text>
+<rect x="394" y="266" width="40" height="24" rx="3" class="red"/>
+<text x="414" y="283" class="mono" text-anchor="middle">B</text>
+<text x="414" y="310" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="442" y="214" width="40" height="24" rx="3" class="red"/>
+<text x="462" y="231" class="mono" text-anchor="middle">C</text>
+<rect x="442" y="240" width="40" height="24" rx="3" class="box"/>
+<text x="462" y="257" class="mono" text-anchor="middle">A</text>
+<rect x="442" y="266" width="40" height="24" rx="3" class="box"/>
+<text x="462" y="283" class="mono" text-anchor="middle">B</text>
+<text x="462" y="310" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="490" y="214" width="40" height="24" rx="3" class="box"/>
+<text x="510" y="231" class="mono" text-anchor="middle">C</text>
+<rect x="490" y="240" width="40" height="24" rx="3" class="red"/>
+<text x="510" y="257" class="mono" text-anchor="middle">D</text>
+<rect x="490" y="266" width="40" height="24" rx="3" class="box"/>
+<text x="510" y="283" class="mono" text-anchor="middle">B</text>
+<text x="510" y="310" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="538" y="214" width="40" height="24" rx="3" class="box"/>
+<text x="558" y="231" class="mono" text-anchor="middle">C</text>
+<rect x="538" y="240" width="40" height="24" rx="3" class="box"/>
+<text x="558" y="257" class="mono" text-anchor="middle">D</text>
+<rect x="538" y="266" width="40" height="24" rx="3" class="red"/>
+<text x="558" y="283" class="mono" text-anchor="middle">A</text>
+<text x="558" y="310" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<rect x="586" y="214" width="40" height="24" rx="3" class="red"/>
+<text x="606" y="231" class="mono" text-anchor="middle">B</text>
+<rect x="586" y="240" width="40" height="24" rx="3" class="box"/>
+<text x="606" y="257" class="mono" text-anchor="middle">D</text>
+<rect x="586" y="266" width="40" height="24" rx="3" class="box"/>
+<text x="606" y="283" class="mono" text-anchor="middle">A</text>
+<text x="606" y="310" class="c-red" text-anchor="middle" style="font-size:11.5px">miss</text>
+<text x="676" y="256" class="h" text-anchor="middle" style="font-size:24px">10</text>
+<text x="676" y="274" class="s" text-anchor="middle">misses</text>
+<text x="154" y="332" class="s">at D, LRU evicts A, the oldest, which is needed next: every reference misses</text>
+<line x1="20" y1="202" x2="700" y2="202" class="lnd"/>
+</svg>

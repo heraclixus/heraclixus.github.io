@@ -1,0 +1,76 @@
+<svg viewBox="0 0 720 524" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-map" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-map" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-map" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<text x="10" y="22" class="t">OPERATING SYSTEM</text>
+<text x="250" y="22" class="t">LLM SERVING: THE GPU</text>
+<text x="490" y="22" class="t">LLM AGENT: THE MODEL AS CPU</text>
+<rect x="10" y="34" width="220" height="52" rx="6" class="box"/>
+<text x="22" y="56" class="h" style="font-size:14px">Processor</text>
+<text x="22" y="75" class="s">CPU cores run instructions</text>
+<rect x="250" y="34" width="220" height="52" rx="6" class="box"/>
+<text x="262" y="56" class="h" style="font-size:14px">Streaming multiprocessors</text>
+<text x="262" y="75" class="s">run the model, a step per token</text>
+<rect x="490" y="34" width="220" height="52" rx="6" class="box"/>
+<text x="502" y="56" class="h" style="font-size:14px">The LLM itself</text>
+<text x="502" y="75" class="s">reads its context, emits tokens</text>
+<rect x="10" y="95" width="220" height="52" rx="6" class="red"/>
+<text x="22" y="117" class="h" style="font-size:14px">Caches</text>
+<text x="22" y="136" class="s">L1 to L3, managed by hardware</text>
+<rect x="250" y="95" width="220" height="52" rx="6" class="red"/>
+<text x="262" y="117" class="h" style="font-size:14px">Registers, shared memory, L2</text>
+<text x="262" y="136" class="s">attention tiles sit in shared memory</text>
+<rect x="490" y="95" width="220" height="52" rx="6" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:4 4"/>
+<text x="600" y="126" class="s" text-anchor="middle">no direct counterpart</text>
+<rect x="10" y="156" width="220" height="52" rx="6" class="blue"/>
+<text x="22" y="178" class="h" style="font-size:14px">Main memory</text>
+<text x="22" y="197" class="s">DRAM holds the working sets</text>
+<rect x="250" y="156" width="220" height="52" rx="6" class="blue"/>
+<text x="262" y="178" class="h" style="font-size:14px">HBM, tens of GB</text>
+<text x="262" y="197" class="s">weights and the KV cache</text>
+<rect x="490" y="156" width="220" height="52" rx="6" class="blue"/>
+<text x="502" y="178" class="h" style="font-size:14px">Context window</text>
+<text x="502" y="197" class="s">what the model can attend to</text>
+<rect x="10" y="217" width="220" height="52" rx="6" class="violet"/>
+<text x="22" y="239" class="h" style="font-size:14px">Backing store (swap)</text>
+<text x="22" y="258" class="s">disk behind virtual memory</text>
+<rect x="250" y="217" width="220" height="52" rx="6" class="violet"/>
+<text x="262" y="239" class="h" style="font-size:14px">Host CPU RAM, then SSD</text>
+<text x="262" y="258" class="s">swapped-out, offloaded KV blocks</text>
+<rect x="490" y="217" width="220" height="52" rx="6" class="violet"/>
+<text x="502" y="239" class="h" style="font-size:14px">Recall store, session log</text>
+<text x="502" y="258" class="s">what compaction pushes out</text>
+<rect x="10" y="278" width="220" height="52" rx="6" class="green"/>
+<text x="22" y="300" class="h" style="font-size:14px">File system</text>
+<text x="22" y="319" class="s">persistent files</text>
+<rect x="250" y="278" width="220" height="52" rx="6" class="green"/>
+<text x="262" y="300" class="h" style="font-size:14px">Disks and object stores</text>
+<text x="262" y="319" class="s">weights at rest, KV saved for reuse</text>
+<rect x="490" y="278" width="220" height="52" rx="6" class="green"/>
+<text x="502" y="300" class="h" style="font-size:14px">Files, vector stores</text>
+<text x="502" y="319" class="s">reached through tool calls</text>
+<rect x="10" y="339" width="220" height="52" rx="6" class="amber"/>
+<text x="22" y="361" class="h" style="font-size:14px">Scheduler</text>
+<text x="22" y="380" class="s">time slices, queues, preemption</text>
+<rect x="250" y="339" width="220" height="52" rx="6" class="amber"/>
+<text x="262" y="361" class="h" style="font-size:14px">Batch scheduler</text>
+<text x="262" y="380" class="s">continuous batching, chunks</text>
+<rect x="490" y="339" width="220" height="52" rx="6" class="amber"/>
+<text x="502" y="361" class="h" style="font-size:14px">Orchestrator</text>
+<text x="502" y="380" class="s">model calls and sub-agents</text>
+<rect x="10" y="400" width="220" height="52" rx="6" class="teal"/>
+<text x="22" y="422" class="h" style="font-size:14px">System calls</text>
+<text x="22" y="441" class="s">a trap into the kernel</text>
+<rect x="250" y="400" width="220" height="52" rx="6" class="box" style="fill:none;stroke:var(--rule);stroke-dasharray:4 4"/>
+<text x="360" y="431" class="s" text-anchor="middle">no direct counterpart</text>
+<rect x="490" y="400" width="220" height="52" rx="6" class="teal"/>
+<text x="502" y="422" class="h" style="font-size:14px">Tool calls</text>
+<text x="502" y="441" class="s">the host executes and returns</text>
+<rect x="10" y="461" width="220" height="52" rx="6" class="box"/>
+<text x="22" y="483" class="h" style="font-size:14px">Protection</text>
+<text x="22" y="502" class="s">rings, least privilege</text>
+<rect x="250" y="461" width="220" height="52" rx="6" class="box"/>
+<text x="262" y="483" class="h" style="font-size:14px">Tenant isolation</text>
+<text x="262" y="502" class="s">caches not shared across tenants</text>
+<rect x="490" y="461" width="220" height="52" rx="6" class="box"/>
+<text x="502" y="483" class="h" style="font-size:14px">Agent security</text>
+<text x="502" y="502" class="s">sandboxes, capabilities</text>
+</svg>

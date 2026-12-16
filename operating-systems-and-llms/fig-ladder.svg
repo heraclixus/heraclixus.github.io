@@ -1,0 +1,36 @@
+<svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-ladder" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-ladder" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-ladder" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<text x="14" y="93" class="s">on-chip caches</text>
+<text x="14" y="155" class="s">main memory</text>
+<text x="14" y="217" class="s">backing store</text>
+<text x="14" y="279" class="s">storage, network</text>
+<text x="300" y="26" class="h" text-anchor="middle">CPU</text>
+<text x="300" y="44" class="s" text-anchor="middle">time to fetch</text>
+<rect x="230" y="60" width="140" height="52" rx="6" class="red"/>
+<text x="300" y="82" text-anchor="middle">L1 and L2 caches</text>
+<text x="300" y="100" class="s" text-anchor="middle">0.5 ns and 7 ns</text>
+<rect x="210" y="122" width="180" height="52" rx="6" class="blue"/>
+<text x="300" y="144" text-anchor="middle">DRAM</text>
+<text x="300" y="162" class="s" text-anchor="middle">100 ns</text>
+<rect x="190" y="184" width="220" height="52" rx="6" class="violet"/>
+<text x="300" y="206" text-anchor="middle">Disk</text>
+<text x="300" y="224" class="s" text-anchor="middle">10 ms per seek</text>
+<rect x="175" y="246" width="250" height="52" rx="6" class="box"/>
+<text x="300" y="268" text-anchor="middle">Remote storage</text>
+<text x="300" y="286" class="s" text-anchor="middle">a 0.5 ms round trip, plus its disk</text>
+<text x="572" y="26" class="h" text-anchor="middle">GPU (NVIDIA A100)</text>
+<text x="572" y="44" class="s" text-anchor="middle">bandwidth</text>
+<rect x="502" y="60" width="140" height="52" rx="6" class="red"/>
+<text x="572" y="82" text-anchor="middle">On-chip SRAM</text>
+<text x="572" y="100" class="s" text-anchor="middle">≈20 MB in all · ≈19 TB/s</text>
+<rect x="482" y="122" width="180" height="52" rx="6" class="blue"/>
+<text x="572" y="144" text-anchor="middle">HBM</text>
+<text x="572" y="162" class="s" text-anchor="middle">40–80 GB · 1.5–2.0 TB/s</text>
+<rect x="462" y="184" width="220" height="52" rx="6" class="violet"/>
+<text x="572" y="206" text-anchor="middle">Host CPU RAM, over PCIe</text>
+<text x="572" y="224" class="s" text-anchor="middle">over 1 TB · 12.8 GB/s</text>
+<rect x="447" y="246" width="250" height="52" rx="6" class="box"/>
+<text x="572" y="268" text-anchor="middle">Local SSD, remote stores</text>
+<text x="572" y="286" class="s" text-anchor="middle">slower still</text>
+<text x="436" y="318" class="s" text-anchor="middle">each row plays the same part on both machines: the host’s RAM is to the GPU what the disk is to the CPU</text>
+</svg>

@@ -1,0 +1,119 @@
+<svg viewBox="0 0 720 286" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-gqa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-gqa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-gqa" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<rect x="15" y="14" width="220" height="222" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<text x="27" y="36" class="h">Multi-head attention</text>
+<text x="27" y="54" class="s">every head has its own keys and values</text>
+<rect x="27" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="37" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="37" y1="93" x2="37" y2="121" class="ln"/>
+<rect x="52" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="62" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="62" y1="93" x2="62" y2="121" class="ln"/>
+<rect x="77" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="87" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="87" y1="93" x2="87" y2="121" class="ln"/>
+<rect x="102" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="112" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="112" y1="93" x2="112" y2="121" class="ln"/>
+<rect x="127" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="137" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="137" y1="93" x2="137" y2="121" class="ln"/>
+<rect x="152" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="162" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="162" y1="93" x2="162" y2="121" class="ln"/>
+<rect x="177" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="187" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="187" y1="93" x2="187" y2="121" class="ln"/>
+<rect x="202" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="212" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="212" y1="93" x2="212" y2="121" class="ln"/>
+<rect x="27" y="122" width="20" height="26" rx="3" class="amber"/>
+<text x="37" y="139" class="s" text-anchor="middle" style="font-size:10.5px">KV</text>
+<rect x="52" y="122" width="20" height="26" rx="3" class="amber"/>
+<text x="62" y="139" class="s" text-anchor="middle" style="font-size:10.5px">KV</text>
+<rect x="77" y="122" width="20" height="26" rx="3" class="amber"/>
+<text x="87" y="139" class="s" text-anchor="middle" style="font-size:10.5px">KV</text>
+<rect x="102" y="122" width="20" height="26" rx="3" class="amber"/>
+<text x="112" y="139" class="s" text-anchor="middle" style="font-size:10.5px">KV</text>
+<rect x="127" y="122" width="20" height="26" rx="3" class="amber"/>
+<text x="137" y="139" class="s" text-anchor="middle" style="font-size:10.5px">KV</text>
+<rect x="152" y="122" width="20" height="26" rx="3" class="amber"/>
+<text x="162" y="139" class="s" text-anchor="middle" style="font-size:10.5px">KV</text>
+<rect x="177" y="122" width="20" height="26" rx="3" class="amber"/>
+<text x="187" y="139" class="s" text-anchor="middle" style="font-size:10.5px">KV</text>
+<rect x="202" y="122" width="20" height="26" rx="3" class="amber"/>
+<text x="212" y="139" class="s" text-anchor="middle" style="font-size:10.5px">KV</text>
+<text x="27" y="172">8 keys and 8 values per token</text>
+<text x="27" y="190" class="s">KV cache at full size</text>
+<text x="27" y="208" class="s">attention intensity: 1</text>
+<rect x="252" y="14" width="220" height="222" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<text x="264" y="36" class="h">Grouped-query attention</text>
+<text x="264" y="54" class="s">groups of query heads share them</text>
+<rect x="264" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="274" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="274" y1="93" x2="274" y2="121" class="ln"/>
+<rect x="289" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="299" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="299" y1="93" x2="299" y2="121" class="ln"/>
+<rect x="314" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="324" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="324" y1="93" x2="324" y2="121" class="ln"/>
+<rect x="339" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="349" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="349" y1="93" x2="349" y2="121" class="ln"/>
+<rect x="364" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="374" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="374" y1="93" x2="374" y2="121" class="ln"/>
+<rect x="389" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="399" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="399" y1="93" x2="399" y2="121" class="ln"/>
+<rect x="414" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="424" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="424" y1="93" x2="424" y2="121" class="ln"/>
+<rect x="439" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="449" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="449" y1="93" x2="449" y2="121" class="ln"/>
+<rect x="264" y="122" width="95" height="26" rx="3" class="amber"/>
+<text x="311.5" y="139" class="s" text-anchor="middle" style="font-size:10.5px">K V</text>
+<rect x="364" y="122" width="95" height="26" rx="3" class="amber"/>
+<text x="411.5" y="139" class="s" text-anchor="middle" style="font-size:10.5px">K V</text>
+<text x="264" y="172">2 keys and 2 values per token</text>
+<text x="264" y="190" class="s">KV cache 4 times smaller</text>
+<text x="264" y="208" class="s">attention intensity: 4</text>
+<rect x="489" y="14" width="220" height="222" rx="8" class="box" style="fill:none;stroke:var(--rule)"/>
+<text x="501" y="36" class="h">Multi-query attention</text>
+<text x="501" y="54" class="s">all heads share one set</text>
+<rect x="501" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="511" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="511" y1="93" x2="511" y2="121" class="ln"/>
+<rect x="526" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="536" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="536" y1="93" x2="536" y2="121" class="ln"/>
+<rect x="551" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="561" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="561" y1="93" x2="561" y2="121" class="ln"/>
+<rect x="576" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="586" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="586" y1="93" x2="586" y2="121" class="ln"/>
+<rect x="601" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="611" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="611" y1="93" x2="611" y2="121" class="ln"/>
+<rect x="626" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="636" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="636" y1="93" x2="636" y2="121" class="ln"/>
+<rect x="651" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="661" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="661" y1="93" x2="661" y2="121" class="ln"/>
+<rect x="676" y="68" width="20" height="24" rx="3" class="blue"/>
+<text x="686" y="84" class="s" text-anchor="middle" style="font-size:10.5px">Q</text>
+<line x1="686" y1="93" x2="686" y2="121" class="ln"/>
+<rect x="501" y="122" width="195" height="26" rx="3" class="amber"/>
+<text x="598.5" y="139" class="s" text-anchor="middle" style="font-size:10.5px">K V</text>
+<text x="501" y="172">1 key and 1 value per token</text>
+<text x="501" y="190" class="s">KV cache 8 times smaller</text>
+<text x="501" y="208" class="s">attention intensity: 8</text>
+<rect x="15" y="252" width="16" height="14" rx="2" class="blue"/>
+<text x="37" y="263" class="s">query heads: computed afresh for each new token, never stored</text>
+<rect x="405" y="252" width="16" height="14" rx="2" class="amber"/>
+<text x="427" y="263" class="s">keys and values: stored in the KV cache</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg viewBox="0 0 720 336" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-ipc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-ipc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-ipc" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<text x="20" y="22" class="t">FORK AND JOIN</text>
+<rect x="20" y="84" width="110" height="60" rx="4" class="violet"/>
+<text x="75" y="108" text-anchor="middle">parent</text>
+<text x="75" y="126" class="mono" text-anchor="middle" style="font-size:11.5px">fork() × 3</text>
+<path d="M132,114 C160,114 160,60 187,60" class="ln" marker-end="url(#m-ipc)"/>
+<rect x="190" y="40" width="130" height="40" rx="4" class="blue"/>
+<text x="255" y="57" text-anchor="middle">child 1</text>
+<text x="255" y="73" class="s" text-anchor="middle" style="font-size:11px">own address space</text>
+<rect x="330" y="52" width="90" height="16" rx="2" class="amber"/>
+<path d="M132,114 C160,114 160,110 187,110" class="ln" marker-end="url(#m-ipc)"/>
+<rect x="190" y="90" width="130" height="40" rx="4" class="blue"/>
+<text x="255" y="107" text-anchor="middle">child 2</text>
+<text x="255" y="123" class="s" text-anchor="middle" style="font-size:11px">own address space</text>
+<rect x="330" y="102" width="150" height="16" rx="2" class="amber"/>
+<path d="M132,114 C160,114 160,160 187,160" class="ln" marker-end="url(#m-ipc)"/>
+<rect x="190" y="140" width="130" height="40" rx="4" class="blue"/>
+<text x="255" y="157" text-anchor="middle">child 3</text>
+<text x="255" y="173" class="s" text-anchor="middle" style="font-size:11px">own address space</text>
+<rect x="330" y="152" width="260" height="16" rx="2" class="red"/>
+<line x1="602" y1="34" x2="602" y2="186" class="lnd"/>
+<line x1="604" y1="114" x2="622" y2="114" class="ln" marker-end="url(#m-ipc)"/>
+<rect x="625" y="94" width="85" height="40" rx="4" class="violet"/>
+<text x="667" y="111" text-anchor="middle">parent</text>
+<text x="667" y="127" class="s" text-anchor="middle">resumes</text>
+<text x="710" y="204" class="s" text-anchor="end">the join ends when the last child exits</text>
+<line x1="20" y1="218" x2="700" y2="218" class="lnd"/>
+<text x="20" y="240" class="t">TWO WAYS TO COMMUNICATE</text>
+<text x="30" y="262">message passing</text>
+<rect x="30" y="272" width="60" height="34" rx="4" class="blue"/>
+<text x="60" y="294" class="mono" text-anchor="middle">A</text>
+<rect x="120" y="272" width="120" height="34" rx="4" class="box"/>
+<text x="180" y="294" class="s" text-anchor="middle">pipe, in the kernel</text>
+<rect x="270" y="272" width="60" height="34" rx="4" class="blue"/>
+<text x="300" y="294" class="mono" text-anchor="middle">B</text>
+<line x1="92" y1="289" x2="117" y2="289" class="ln" marker-end="url(#m-ipc)"/>
+<line x1="242" y1="289" x2="267" y2="289" class="ln" marker-end="url(#m-ipc)"/>
+<text x="30" y="326" class="s" style="font-size:11.5px">copied through the kernel; each sees only what is sent</text>
+<text x="380" y="262">shared memory</text>
+<rect x="380" y="272" width="60" height="34" rx="4" class="blue"/>
+<text x="410" y="294" class="mono" text-anchor="middle">A</text>
+<rect x="480" y="272" width="140" height="34" rx="4" class="amber"/>
+<text x="550" y="294" class="s" text-anchor="middle">one physical page</text>
+<rect x="650" y="272" width="60" height="34" rx="4" class="blue"/>
+<text x="680" y="294" class="mono" text-anchor="middle">B</text>
+<line x1="442" y1="289" x2="477" y2="289" class="ln" marker-end="url(#m-ipc)"/>
+<line x1="648" y1="289" x2="623" y2="289" class="ln" marker-end="url(#m-ipc)"/>
+<text x="380" y="326" class="s" style="font-size:11.5px">no copy, but the writers must coordinate</text>
+</svg>
