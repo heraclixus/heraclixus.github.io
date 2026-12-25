@@ -1,0 +1,244 @@
+<svg viewBox="0 0 720 400" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-batching" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-batching" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-batching" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<text x="20" y="54" class="h">Request-level</text>
+<text x="20" y="72" class="h">batching</text>
+<text x="20" y="94" class="s">waits for the longest</text>
+<text x="196" y="43" class="s" text-anchor="end">slot 1</text>
+<text x="196" y="64" class="s" text-anchor="end">slot 2</text>
+<text x="196" y="85" class="s" text-anchor="end">slot 3</text>
+<text x="196" y="106" class="s" text-anchor="end">slot 4</text>
+<rect x="205" y="30" width="29" height="17" rx="2" class="k-blue"/>
+<text x="219.5" y="42.5" class="on-k" text-anchor="middle" style="font-size:10.5px">A</text>
+<rect x="236" y="30" width="29" height="17" rx="2" class="blue"/>
+<rect x="267" y="30" width="29" height="17" rx="2" class="blue"/>
+<rect x="298" y="30" width="29" height="17" rx="2" class="blue"/>
+<rect x="329" y="30" width="29" height="17" rx="2" class="blue"/>
+<rect x="205" y="51" width="29" height="17" rx="2" class="k-amber"/>
+<text x="219.5" y="63.5" class="on-k" text-anchor="middle" style="font-size:10.5px">B</text>
+<rect x="236" y="51" width="29" height="17" rx="2" class="amber"/>
+<rect x="267" y="51" width="29" height="17" rx="2" class="amber"/>
+<rect x="298" y="51" width="29" height="17" rx="2" class="amber"/>
+<rect x="329" y="51" width="29" height="17" rx="2" class="amber"/>
+<rect x="360" y="51" width="29" height="17" rx="2" class="amber"/>
+<rect x="391" y="51" width="29" height="17" rx="2" class="amber"/>
+<rect x="422" y="51" width="29" height="17" rx="2" class="amber"/>
+<rect x="453" y="51" width="29" height="17" rx="2" class="amber"/>
+<rect x="205" y="72" width="29" height="17" rx="2" class="k-green"/>
+<text x="219.5" y="84.5" class="on-k" text-anchor="middle" style="font-size:10.5px">C</text>
+<rect x="236" y="72" width="29" height="17" rx="2" class="green"/>
+<rect x="267" y="72" width="29" height="17" rx="2" class="green"/>
+<rect x="205" y="93" width="29" height="17" rx="2" class="k-violet"/>
+<text x="219.5" y="105.5" class="on-k" text-anchor="middle" style="font-size:10.5px">D</text>
+<rect x="236" y="93" width="29" height="17" rx="2" class="violet"/>
+<rect x="267" y="93" width="29" height="17" rx="2" class="violet"/>
+<rect x="298" y="93" width="29" height="17" rx="2" class="violet"/>
+<rect x="329" y="93" width="29" height="17" rx="2" class="violet"/>
+<rect x="360" y="93" width="29" height="17" rx="2" class="violet"/>
+<rect x="391" y="93" width="29" height="17" rx="2" class="violet"/>
+<rect x="360" y="30" width="122" height="17" rx="2" class="box" style="fill:url(#h-batching);stroke:var(--text-muted)"/>
+<rect x="298" y="72" width="184" height="17" rx="2" class="box" style="fill:url(#h-batching);stroke:var(--text-muted)"/>
+<rect x="422" y="93" width="60" height="17" rx="2" class="box" style="fill:url(#h-batching);stroke:var(--text-muted)"/>
+<rect x="484" y="30" width="29" height="17" rx="2" class="k-teal"/>
+<text x="498.5" y="42.5" class="on-k" text-anchor="middle" style="font-size:10.5px">E</text>
+<rect x="515" y="30" width="29" height="17" rx="2" class="teal"/>
+<rect x="546" y="30" width="29" height="17" rx="2" class="teal"/>
+<rect x="577" y="30" width="29" height="17" rx="2" class="teal"/>
+<rect x="608" y="30" width="29" height="17" rx="2" class="teal"/>
+<rect x="639" y="30" width="29" height="17" rx="2" class="teal"/>
+<rect x="670" y="30" width="29" height="17" rx="2" class="teal"/>
+<rect x="484" y="51" width="29" height="17" rx="2" class="k-red"/>
+<text x="498.5" y="63.5" class="on-k" text-anchor="middle" style="font-size:10.5px">F</text>
+<rect x="515" y="51" width="29" height="17" rx="2" class="red"/>
+<rect x="546" y="51" width="29" height="17" rx="2" class="red"/>
+<rect x="577" y="51" width="29" height="17" rx="2" class="red"/>
+<rect x="608" y="51" width="29" height="17" rx="2" class="red"/>
+<rect x="639" y="51" width="29" height="17" rx="2" class="red"/>
+<rect x="670" y="51" width="29" height="17" rx="2" class="red"/>
+<rect x="484" y="72" width="29" height="17" rx="2" class="k-blue"/>
+<text x="498.5" y="84.5" class="on-k" text-anchor="middle" style="font-size:10.5px">G</text>
+<rect x="515" y="72" width="29" height="17" rx="2" class="blue"/>
+<rect x="546" y="72" width="29" height="17" rx="2" class="blue"/>
+<rect x="577" y="72" width="29" height="17" rx="2" class="blue"/>
+<rect x="608" y="72" width="29" height="17" rx="2" class="blue"/>
+<rect x="639" y="72" width="29" height="17" rx="2" class="blue"/>
+<rect x="670" y="72" width="29" height="17" rx="2" class="blue"/>
+<rect x="484" y="93" width="29" height="17" rx="2" class="k-amber"/>
+<text x="498.5" y="105.5" class="on-k" text-anchor="middle" style="font-size:10.5px">H</text>
+<rect x="515" y="93" width="29" height="17" rx="2" class="amber"/>
+<rect x="546" y="93" width="29" height="17" rx="2" class="amber"/>
+<rect x="577" y="93" width="29" height="17" rx="2" class="amber"/>
+<rect x="608" y="93" width="29" height="17" rx="2" class="amber"/>
+<rect x="639" y="93" width="29" height="17" rx="2" class="amber"/>
+<rect x="670" y="93" width="29" height="17" rx="2" class="amber"/>
+<text x="20" y="174" class="h">Iteration-level</text>
+<text x="20" y="192" class="h">batching</text>
+<text x="20" y="214" class="s">a long prompt stalls all</text>
+<text x="196" y="163" class="s" text-anchor="end">slot 1</text>
+<text x="196" y="184" class="s" text-anchor="end">slot 2</text>
+<text x="196" y="205" class="s" text-anchor="end">slot 3</text>
+<text x="196" y="226" class="s" text-anchor="end">slot 4</text>
+<rect x="205" y="150" width="29" height="17" rx="2" class="k-blue"/>
+<text x="219.5" y="162.5" class="on-k" text-anchor="middle" style="font-size:10.5px">A</text>
+<rect x="236" y="150" width="29" height="17" rx="2" class="blue"/>
+<rect x="267" y="150" width="29" height="17" rx="2" class="blue"/>
+<rect x="298" y="150" width="91" height="17" rx="2" class="red" style="fill:url(#h-batching);stroke:var(--s-red)"/>
+<rect x="391" y="150" width="29" height="17" rx="2" class="blue"/>
+<rect x="422" y="150" width="29" height="17" rx="2" class="blue"/>
+<rect x="453" y="150" width="29" height="17" rx="2" class="k-teal"/>
+<text x="467.5" y="162.5" class="on-k" text-anchor="middle" style="font-size:10.5px">E</text>
+<rect x="484" y="150" width="29" height="17" rx="2" class="teal"/>
+<rect x="515" y="150" width="29" height="17" rx="2" class="teal"/>
+<rect x="546" y="150" width="29" height="17" rx="2" class="teal"/>
+<rect x="577" y="150" width="29" height="17" rx="2" class="teal"/>
+<rect x="608" y="150" width="29" height="17" rx="2" class="teal"/>
+<rect x="639" y="150" width="29" height="17" rx="2" class="teal"/>
+<rect x="670" y="150" width="29" height="17" rx="2" class="teal"/>
+<rect x="205" y="171" width="29" height="17" rx="2" class="k-amber"/>
+<text x="219.5" y="183.5" class="on-k" text-anchor="middle" style="font-size:10.5px">B</text>
+<rect x="236" y="171" width="29" height="17" rx="2" class="amber"/>
+<rect x="267" y="171" width="29" height="17" rx="2" class="amber"/>
+<rect x="298" y="171" width="91" height="17" rx="2" class="red" style="fill:url(#h-batching);stroke:var(--s-red)"/>
+<rect x="391" y="171" width="29" height="17" rx="2" class="amber"/>
+<rect x="422" y="171" width="29" height="17" rx="2" class="amber"/>
+<rect x="453" y="171" width="29" height="17" rx="2" class="amber"/>
+<rect x="484" y="171" width="29" height="17" rx="2" class="amber"/>
+<rect x="515" y="171" width="29" height="17" rx="2" class="amber"/>
+<rect x="546" y="171" width="29" height="17" rx="2" class="amber"/>
+<rect x="577" y="171" width="29" height="17" rx="2" class="k-red"/>
+<text x="591.5" y="183.5" class="on-k" text-anchor="middle" style="font-size:10.5px">F</text>
+<rect x="608" y="171" width="29" height="17" rx="2" class="red"/>
+<rect x="639" y="171" width="29" height="17" rx="2" class="red"/>
+<rect x="670" y="171" width="29" height="17" rx="2" class="red"/>
+<rect x="205" y="192" width="29" height="17" rx="2" class="k-green"/>
+<text x="219.5" y="204.5" class="on-k" text-anchor="middle" style="font-size:10.5px">C</text>
+<rect x="236" y="192" width="29" height="17" rx="2" class="green"/>
+<rect x="267" y="192" width="29" height="17" rx="2" class="green"/>
+<rect x="298" y="192" width="91" height="17" rx="2" class="k-violet"/>
+<text x="343.5" y="204.5" class="on-k" text-anchor="middle" style="font-size:10.5px">long prompt X</text>
+<rect x="391" y="192" width="29" height="17" rx="2" class="violet"/>
+<rect x="422" y="192" width="29" height="17" rx="2" class="violet"/>
+<rect x="453" y="192" width="29" height="17" rx="2" class="violet"/>
+<rect x="484" y="192" width="29" height="17" rx="2" class="violet"/>
+<rect x="515" y="192" width="29" height="17" rx="2" class="violet"/>
+<rect x="546" y="192" width="29" height="17" rx="2" class="violet"/>
+<rect x="577" y="192" width="29" height="17" rx="2" class="violet"/>
+<rect x="608" y="192" width="29" height="17" rx="2" class="violet"/>
+<rect x="639" y="192" width="29" height="17" rx="2" class="violet"/>
+<rect x="670" y="192" width="29" height="17" rx="2" class="violet"/>
+<rect x="205" y="213" width="29" height="17" rx="2" class="k-violet"/>
+<text x="219.5" y="225.5" class="on-k" text-anchor="middle" style="font-size:10.5px">D</text>
+<rect x="236" y="213" width="29" height="17" rx="2" class="violet"/>
+<rect x="267" y="213" width="29" height="17" rx="2" class="violet"/>
+<rect x="298" y="213" width="91" height="17" rx="2" class="red" style="fill:url(#h-batching);stroke:var(--s-red)"/>
+<rect x="391" y="213" width="29" height="17" rx="2" class="violet"/>
+<rect x="422" y="213" width="29" height="17" rx="2" class="violet"/>
+<rect x="453" y="213" width="29" height="17" rx="2" class="violet"/>
+<rect x="484" y="213" width="29" height="17" rx="2" class="violet"/>
+<rect x="515" y="213" width="29" height="17" rx="2" class="k-green"/>
+<text x="529.5" y="225.5" class="on-k" text-anchor="middle" style="font-size:10.5px">H</text>
+<rect x="546" y="213" width="29" height="17" rx="2" class="green"/>
+<rect x="577" y="213" width="29" height="17" rx="2" class="green"/>
+<rect x="608" y="213" width="29" height="17" rx="2" class="green"/>
+<rect x="639" y="213" width="29" height="17" rx="2" class="green"/>
+<rect x="670" y="213" width="29" height="17" rx="2" class="green"/>
+<text x="20" y="294" class="h">Chunked prefill</text>
+<text x="20" y="312" class="h">(Sarathi-Serve)</text>
+<text x="20" y="334" class="s">no stalls</text>
+<text x="196" y="283" class="s" text-anchor="end">slot 1</text>
+<text x="196" y="304" class="s" text-anchor="end">slot 2</text>
+<text x="196" y="325" class="s" text-anchor="end">slot 3</text>
+<text x="196" y="346" class="s" text-anchor="end">slot 4</text>
+<rect x="205" y="270" width="29" height="17" rx="2" class="k-blue"/>
+<text x="219.5" y="282.5" class="on-k" text-anchor="middle" style="font-size:10.5px">A</text>
+<rect x="236" y="270" width="29" height="17" rx="2" class="blue"/>
+<rect x="267" y="270" width="29" height="17" rx="2" class="blue"/>
+<rect x="298" y="270" width="29" height="17" rx="2" class="blue"/>
+<rect x="329" y="270" width="29" height="17" rx="2" class="blue"/>
+<rect x="360" y="270" width="29" height="17" rx="2" class="k-teal"/>
+<text x="374.5" y="282.5" class="on-k" text-anchor="middle" style="font-size:10.5px">E</text>
+<rect x="391" y="270" width="29" height="17" rx="2" class="teal"/>
+<rect x="422" y="270" width="29" height="17" rx="2" class="teal"/>
+<rect x="453" y="270" width="29" height="17" rx="2" class="teal"/>
+<rect x="484" y="270" width="29" height="17" rx="2" class="teal"/>
+<rect x="515" y="270" width="29" height="17" rx="2" class="teal"/>
+<rect x="546" y="270" width="29" height="17" rx="2" class="teal"/>
+<rect x="577" y="270" width="29" height="17" rx="2" class="teal"/>
+<rect x="608" y="270" width="29" height="17" rx="2" class="teal"/>
+<rect x="639" y="270" width="29" height="17" rx="2" class="teal"/>
+<rect x="670" y="270" width="29" height="17" rx="2" class="teal"/>
+<rect x="205" y="291" width="29" height="17" rx="2" class="k-amber"/>
+<text x="219.5" y="303.5" class="on-k" text-anchor="middle" style="font-size:10.5px">B</text>
+<rect x="236" y="291" width="29" height="17" rx="2" class="amber"/>
+<rect x="267" y="291" width="29" height="17" rx="2" class="amber"/>
+<rect x="298" y="291" width="29" height="17" rx="2" class="amber"/>
+<rect x="329" y="291" width="29" height="17" rx="2" class="amber"/>
+<rect x="360" y="291" width="29" height="17" rx="2" class="amber"/>
+<rect x="391" y="291" width="29" height="17" rx="2" class="amber"/>
+<rect x="422" y="291" width="29" height="17" rx="2" class="amber"/>
+<rect x="453" y="291" width="29" height="17" rx="2" class="amber"/>
+<rect x="484" y="291" width="29" height="17" rx="2" class="k-red"/>
+<text x="498.5" y="303.5" class="on-k" text-anchor="middle" style="font-size:10.5px">F</text>
+<rect x="515" y="291" width="29" height="17" rx="2" class="red"/>
+<rect x="546" y="291" width="29" height="17" rx="2" class="red"/>
+<rect x="577" y="291" width="29" height="17" rx="2" class="red"/>
+<rect x="608" y="291" width="29" height="17" rx="2" class="red"/>
+<rect x="639" y="291" width="29" height="17" rx="2" class="red"/>
+<rect x="670" y="291" width="29" height="17" rx="2" class="red"/>
+<rect x="205" y="312" width="29" height="17" rx="2" class="k-green"/>
+<text x="219.5" y="324.5" class="on-k" text-anchor="middle" style="font-size:10.5px">C</text>
+<rect x="236" y="312" width="29" height="17" rx="2" class="green"/>
+<rect x="267" y="312" width="29" height="17" rx="2" class="green"/>
+<rect x="298" y="312" width="29" height="17" rx="2" class="k-violet"/>
+<text x="312.5" y="324.5" class="on-k" text-anchor="middle" style="font-size:10.5px">X1</text>
+<rect x="329" y="312" width="29" height="17" rx="2" class="k-violet"/>
+<text x="343.5" y="324.5" class="on-k" text-anchor="middle" style="font-size:10.5px">X2</text>
+<rect x="360" y="312" width="29" height="17" rx="2" class="k-violet"/>
+<text x="374.5" y="324.5" class="on-k" text-anchor="middle" style="font-size:10.5px">X3</text>
+<rect x="391" y="312" width="29" height="17" rx="2" class="violet"/>
+<rect x="422" y="312" width="29" height="17" rx="2" class="violet"/>
+<rect x="453" y="312" width="29" height="17" rx="2" class="violet"/>
+<rect x="484" y="312" width="29" height="17" rx="2" class="violet"/>
+<rect x="515" y="312" width="29" height="17" rx="2" class="violet"/>
+<rect x="546" y="312" width="29" height="17" rx="2" class="violet"/>
+<rect x="577" y="312" width="29" height="17" rx="2" class="violet"/>
+<rect x="608" y="312" width="29" height="17" rx="2" class="violet"/>
+<rect x="639" y="312" width="29" height="17" rx="2" class="violet"/>
+<rect x="670" y="312" width="29" height="17" rx="2" class="violet"/>
+<rect x="205" y="333" width="29" height="17" rx="2" class="k-violet"/>
+<text x="219.5" y="345.5" class="on-k" text-anchor="middle" style="font-size:10.5px">D</text>
+<rect x="236" y="333" width="29" height="17" rx="2" class="violet"/>
+<rect x="267" y="333" width="29" height="17" rx="2" class="violet"/>
+<rect x="298" y="333" width="29" height="17" rx="2" class="violet"/>
+<rect x="329" y="333" width="29" height="17" rx="2" class="violet"/>
+<rect x="360" y="333" width="29" height="17" rx="2" class="violet"/>
+<rect x="391" y="333" width="29" height="17" rx="2" class="violet"/>
+<rect x="422" y="333" width="29" height="17" rx="2" class="k-green"/>
+<text x="436.5" y="345.5" class="on-k" text-anchor="middle" style="font-size:10.5px">H</text>
+<rect x="453" y="333" width="29" height="17" rx="2" class="green"/>
+<rect x="484" y="333" width="29" height="17" rx="2" class="green"/>
+<rect x="515" y="333" width="29" height="17" rx="2" class="green"/>
+<rect x="546" y="333" width="29" height="17" rx="2" class="green"/>
+<rect x="577" y="333" width="29" height="17" rx="2" class="green"/>
+<rect x="608" y="333" width="29" height="17" rx="2" class="green"/>
+<rect x="639" y="333" width="29" height="17" rx="2" class="green"/>
+<rect x="670" y="333" width="29" height="17" rx="2" class="green"/>
+<line x1="204" y1="372" x2="700" y2="372" class="ln" marker-end="url(#m-batching)"/>
+<line x1="204" y1="369" x2="204" y2="375" class="ln"/>
+<line x1="266" y1="369" x2="266" y2="375" class="ln"/>
+<line x1="328" y1="369" x2="328" y2="375" class="ln"/>
+<line x1="390" y1="369" x2="390" y2="375" class="ln"/>
+<line x1="452" y1="369" x2="452" y2="375" class="ln"/>
+<line x1="514" y1="369" x2="514" y2="375" class="ln"/>
+<line x1="576" y1="369" x2="576" y2="375" class="ln"/>
+<line x1="638" y1="369" x2="638" y2="375" class="ln"/>
+<line x1="700" y1="369" x2="700" y2="375" class="ln"/>
+<text x="452" y="390" class="s" text-anchor="middle">time, in decode iterations</text>
+<rect x="20" y="342" width="14" height="12" rx="2" class="k-blue"/>
+<text x="40" y="352" class="s">prefill</text>
+<rect x="20" y="358" width="14" height="12" rx="2" class="blue"/>
+<text x="40" y="368" class="s">decode token</text>
+<rect x="20" y="374" width="14" height="12" rx="2" class="box" style="fill:url(#h-batching);stroke:var(--text-muted)"/>
+<text x="40" y="384" class="s">idle</text>
+<rect x="84" y="374" width="14" height="12" rx="2" class="red" style="fill:url(#h-batching);stroke:var(--s-red)"/>
+<text x="104" y="384" class="s">stalled</text>
+</svg>

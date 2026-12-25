@@ -1,0 +1,57 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-spec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-spec" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-spec" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<text x="20" y="52" class="h">draft model</text>
+<text x="20" y="70" class="s">small and fast</text>
+<text x="20" y="142" class="h">target model</text>
+<text x="20" y="160" class="s">large and slow</text>
+<text x="20" y="232" class="h">output</text>
+<text x="20" y="250" class="s">after one target pass</text>
+<rect x="170" y="38" width="76" height="34" rx="6" class="green"/>
+<text x="208" y="60" class="mono" text-anchor="middle">the</text>
+<line x1="248" y1="55" x2="260" y2="55" class="ln" marker-end="url(#m-spec)"/>
+<line x1="208" y1="74" x2="208" y2="122" class="lnd" marker-end="url(#m-spec)"/>
+<rect x="262" y="38" width="76" height="34" rx="6" class="green"/>
+<text x="300" y="60" class="mono" text-anchor="middle">page</text>
+<line x1="340" y1="55" x2="352" y2="55" class="ln" marker-end="url(#m-spec)"/>
+<line x1="300" y1="74" x2="300" y2="122" class="lnd" marker-end="url(#m-spec)"/>
+<rect x="354" y="38" width="76" height="34" rx="6" class="green"/>
+<text x="392" y="60" class="mono" text-anchor="middle">table</text>
+<line x1="432" y1="55" x2="444" y2="55" class="ln" marker-end="url(#m-spec)"/>
+<line x1="392" y1="74" x2="392" y2="122" class="lnd" marker-end="url(#m-spec)"/>
+<rect x="446" y="38" width="76" height="34" rx="6" class="green"/>
+<text x="484" y="60" class="mono" text-anchor="middle">is</text>
+<line x1="484" y1="74" x2="484" y2="122" class="lnd" marker-end="url(#m-spec)"/>
+<text x="170" y="28" class="s">guesses γ = 4 tokens, one after another</text>
+<rect x="170" y="126" width="352" height="44" rx="6" class="blue"/>
+<text x="346" y="153" text-anchor="middle">checks all four guesses in one parallel pass</text>
+<line x1="208" y1="172" x2="208" y2="212" class="ln" marker-end="url(#m-spec)"/>
+<rect x="170" y="216" width="76" height="34" rx="6" class="green"/>
+<text x="208" y="238" class="mono" text-anchor="middle">the</text>
+<text x="208" y="268" class="s" text-anchor="middle">kept</text>
+<line x1="300" y1="172" x2="300" y2="212" class="ln" marker-end="url(#m-spec)"/>
+<rect x="262" y="216" width="76" height="34" rx="6" class="green"/>
+<text x="300" y="238" class="mono" text-anchor="middle">page</text>
+<text x="300" y="268" class="s" text-anchor="middle">kept</text>
+<line x1="392" y1="172" x2="392" y2="212" class="ln" marker-end="url(#m-spec)"/>
+<rect x="354" y="216" width="76" height="34" rx="6" class="green"/>
+<text x="392" y="238" class="mono" text-anchor="middle">table</text>
+<text x="392" y="268" class="s" text-anchor="middle">kept</text>
+<line x1="484" y1="172" x2="484" y2="212" class="ln" marker-end="url(#m-spec)"/>
+<rect x="446" y="216" width="76" height="34" rx="6" class="blue"/>
+<text x="484" y="238" class="mono" text-anchor="middle">maps</text>
+<text x="484" y="268" class="s" text-anchor="middle">resampled</text>
+<text x="446" y="286" class="s" text-anchor="middle">“is” was rejected; the target supplies its own token</text>
+<rect x="552" y="38" width="156" height="212" rx="6" class="violet"/>
+<text x="564" y="62" class="h">The CPU analogy:</text>
+<text x="564" y="78" class="h">branch prediction</text>
+<text x="564" y="94" class="s"></text>
+<text x="564" y="110" class="s">guess cheaply,</text>
+<text x="564" y="126" class="s">run ahead,</text>
+<text x="564" y="142" class="s">verify against the</text>
+<text x="564" y="158" class="s">truth, and discard</text>
+<text x="564" y="174" class="s">the work on a miss.</text>
+<text x="564" y="190" class="s"></text>
+<text x="564" y="206" class="s">Here the “branch”</text>
+<text x="564" y="222" class="s">is a probability</text>
+<text x="564" y="238" class="s">distribution.</text>
+</svg>

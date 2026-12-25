@@ -1,0 +1,73 @@
+<svg viewBox="0 0 720 452" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-interrupt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-interrupt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-interrupt" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<text x="20" y="22" class="t">IN AN OPERATING SYSTEM</text>
+<text x="20" y="71" class="h">interrupt</text>
+<text x="20" y="90" class="s">from a device</text>
+<rect x="150" y="60" width="112" height="28" rx="3" class="blue"/>
+<text x="206" y="79" text-anchor="middle" style="font-size:12px">program</text>
+<rect x="262" y="60" width="56" height="28" rx="3" class="red"/>
+<text x="290" y="79" text-anchor="middle" style="font-size:12px">top half</text>
+<rect x="318" y="60" width="102" height="28" rx="3" class="amber"/>
+<text x="369" y="79" text-anchor="middle" style="font-size:12px">bottom half</text>
+<rect x="420" y="60" width="140" height="28" rx="3" class="blue"/>
+<text x="490" y="79" text-anchor="middle" style="font-size:12px">program</text>
+<line x1="255" y1="38" x2="255" y2="57" class="lna" marker-end="url(#ma-interrupt)"/>
+<text x="245" y="50" class="s" text-anchor="end" style="font-size:11.5px">device raises an interrupt</text>
+<text x="290" y="104" class="s" text-anchor="middle" style="font-size:11.5px">at once</text>
+<text x="369" y="104" class="s" text-anchor="middle" style="font-size:11.5px">interrupts on</text>
+<text x="578" y="70" class="s" style="font-size:11.5px">runs after the current</text>
+<text x="578" y="86" class="s" style="font-size:11.5px">instruction; the program</text>
+<text x="578" y="102" class="s" style="font-size:11.5px">never knows it stopped</text>
+<text x="20" y="161" class="h">signal</text>
+<text x="20" y="180" class="s">to a process P</text>
+<rect x="150" y="150" width="90" height="28" rx="3" class="blue"/>
+<text x="195" y="169" text-anchor="middle" style="font-size:12px">P runs</text>
+<rect x="240" y="150" width="180" height="28" rx="3" class="box"/>
+<text x="330" y="169" text-anchor="middle" style="font-size:12px">another process runs</text>
+<rect x="420" y="150" width="60" height="28" rx="3" class="red"/>
+<text x="450" y="169" text-anchor="middle" style="font-size:12px">handler</text>
+<rect x="480" y="150" width="80" height="28" rx="3" class="blue"/>
+<text x="520" y="169" text-anchor="middle" style="font-size:12px">P resumes</text>
+<line x1="290" y1="128" x2="290" y2="147" class="lna" marker-end="url(#ma-interrupt)"/>
+<text x="280" y="140" class="s" text-anchor="end" style="font-size:11.5px">SIGINT sent (Ctrl-C)</text>
+<line x1="290" y1="192" x2="418" y2="192" class="lna" marker-end="url(#ma-interrupt)" style="stroke-dasharray:4 3"/>
+<text x="355" y="207" class="c-red" text-anchor="middle" style="font-size:11.5px">pending until the kernel returns to P</text>
+<text x="578" y="160" class="s" style="font-size:11.5px">delivered when P next</text>
+<text x="578" y="176" class="s" style="font-size:11.5px">returns to user mode;</text>
+<text x="578" y="192" class="s" style="font-size:11.5px">SIGKILL cannot be</text>
+<text x="578" y="208" class="s" style="font-size:11.5px">caught or ignored</text>
+<line x1="20" y1="236" x2="700" y2="236" class="lnd"/>
+<text x="20" y="258" class="t">IN AN AGENT HARNESS</text>
+<text x="20" y="301" class="h">Esc</text>
+<text x="20" y="320" class="s">the user interrupts</text>
+<rect x="150" y="290" width="140" height="28" rx="3" class="violet"/>
+<text x="220" y="309" text-anchor="middle" style="font-size:12px">model generating</text>
+<rect x="290" y="290" width="70" height="28" rx="3" class="red"/>
+<text x="325" y="309" text-anchor="middle" style="font-size:12px">stopped</text>
+<rect x="360" y="290" width="100" height="28" rx="3" class="box"/>
+<text x="410" y="309" text-anchor="middle" style="font-size:12px">user redirects</text>
+<rect x="460" y="290" width="100" height="28" rx="3" class="violet"/>
+<text x="510" y="309" text-anchor="middle" style="font-size:12px">next turn</text>
+<line x1="288" y1="268" x2="288" y2="287" class="lna" marker-end="url(#ma-interrupt)"/>
+<text x="278" y="280" class="s" text-anchor="end" style="font-size:11.5px">Esc</text>
+<text x="325" y="334" class="s" text-anchor="middle" style="font-size:11.5px">by the harness, at once</text>
+<text x="578" y="300" class="s" style="font-size:11.5px">the harness stops it</text>
+<text x="578" y="316" class="s" style="font-size:11.5px">at once, keeping the</text>
+<text x="578" y="332" class="s" style="font-size:11.5px">work; the model learns</text>
+<text x="578" y="348" class="s" style="font-size:11.5px">of it only as text</text>
+<text x="20" y="391" class="h">message</text>
+<text x="20" y="410" class="s">queued by the user</text>
+<rect x="150" y="380" width="100" height="28" rx="3" class="violet"/>
+<text x="200" y="399" text-anchor="middle" style="font-size:12px">model turn</text>
+<rect x="250" y="380" width="150" height="28" rx="3" class="teal"/>
+<text x="325" y="399" text-anchor="middle" style="font-size:12px">tool calls run</text>
+<rect x="400" y="380" width="160" height="28" rx="3" class="violet"/>
+<text x="480" y="399" text-anchor="middle" style="font-size:12px">model reads it, replans</text>
+<line x1="320" y1="358" x2="320" y2="377" class="lna" marker-end="url(#ma-interrupt)"/>
+<text x="310" y="370" class="s" text-anchor="end" style="font-size:11.5px">user types a message</text>
+<line x1="320" y1="422" x2="398" y2="422" class="lna" marker-end="url(#ma-interrupt)" style="stroke-dasharray:4 3"/>
+<text x="360" y="437" class="c-red" text-anchor="middle" style="font-size:11.5px">held until the calls finish</text>
+<text x="578" y="390" class="s" style="font-size:11.5px">passed to the model</text>
+<text x="578" y="406" class="s" style="font-size:11.5px">as text when the tool</text>
+<text x="578" y="422" class="s" style="font-size:11.5px">calls finish</text>
+</svg>

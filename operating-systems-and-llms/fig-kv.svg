@@ -1,0 +1,73 @@
+<svg viewBox="0 0 720 318" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-kv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-kv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-kv" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<text x="40" y="26" class="t">PREFILL</text>
+<text x="344" y="26" class="t">DECODE</text>
+<rect x="40" y="40" width="296" height="58" rx="6" class="blue"/>
+<text x="188" y="64" class="h" text-anchor="middle">one pass over the whole prompt</text>
+<text x="188" y="85" class="s" text-anchor="middle">matrix × matrix: compute-bound</text>
+<rect x="344" y="40" width="52" height="58" rx="6" class="green"/>
+<text x="370" y="66" text-anchor="middle">step 1</text>
+<text x="370" y="85" class="s" text-anchor="middle">1 token</text>
+<rect x="404" y="40" width="52" height="58" rx="6" class="green"/>
+<text x="430" y="66" text-anchor="middle">step 2</text>
+<text x="430" y="85" class="s" text-anchor="middle">1 token</text>
+<rect x="464" y="40" width="52" height="58" rx="6" class="green"/>
+<text x="490" y="66" text-anchor="middle">step 3</text>
+<text x="490" y="85" class="s" text-anchor="middle">1 token</text>
+<text x="536" y="64" class="h">token by token</text>
+<text x="536" y="85" class="s">matrix × vector: memory-bound</text>
+<line x1="70" y1="100" x2="70" y2="190" class="ln" marker-end="url(#m-kv)"/>
+<rect x="43" y="196" width="54" height="22" rx="3" class="amber"/>
+<rect x="43" y="220" width="54" height="22" rx="3" class="amber"/>
+<text x="70" y="212" class="s" text-anchor="middle">K</text>
+<text x="70" y="236" class="s" text-anchor="middle">V</text>
+<text x="70" y="262" class="s" text-anchor="middle">Explain</text>
+<line x1="130" y1="100" x2="130" y2="190" class="ln" marker-end="url(#m-kv)"/>
+<rect x="103" y="196" width="54" height="22" rx="3" class="amber"/>
+<rect x="103" y="220" width="54" height="22" rx="3" class="amber"/>
+<text x="130" y="212" class="s" text-anchor="middle">K</text>
+<text x="130" y="236" class="s" text-anchor="middle">V</text>
+<text x="130" y="262" class="s" text-anchor="middle">paging</text>
+<line x1="190" y1="100" x2="190" y2="190" class="ln" marker-end="url(#m-kv)"/>
+<rect x="163" y="196" width="54" height="22" rx="3" class="amber"/>
+<rect x="163" y="220" width="54" height="22" rx="3" class="amber"/>
+<text x="190" y="212" class="s" text-anchor="middle">K</text>
+<text x="190" y="236" class="s" text-anchor="middle">V</text>
+<text x="190" y="262" class="s" text-anchor="middle">to</text>
+<line x1="250" y1="100" x2="250" y2="190" class="ln" marker-end="url(#m-kv)"/>
+<rect x="223" y="196" width="54" height="22" rx="3" class="amber"/>
+<rect x="223" y="220" width="54" height="22" rx="3" class="amber"/>
+<text x="250" y="212" class="s" text-anchor="middle">K</text>
+<text x="250" y="236" class="s" text-anchor="middle">V</text>
+<text x="250" y="262" class="s" text-anchor="middle">a</text>
+<line x1="310" y1="100" x2="310" y2="190" class="ln" marker-end="url(#m-kv)"/>
+<rect x="283" y="196" width="54" height="22" rx="3" class="amber"/>
+<rect x="283" y="220" width="54" height="22" rx="3" class="amber"/>
+<text x="310" y="212" class="s" text-anchor="middle">K</text>
+<text x="310" y="236" class="s" text-anchor="middle">V</text>
+<text x="310" y="262" class="s" text-anchor="middle">student</text>
+<line x1="370" y1="100" x2="370" y2="190" class="ln" marker-end="url(#m-kv)"/>
+<rect x="343" y="196" width="54" height="22" rx="3" class="green"/>
+<rect x="343" y="220" width="54" height="22" rx="3" class="green"/>
+<text x="370" y="212" class="s" text-anchor="middle">K</text>
+<text x="370" y="236" class="s" text-anchor="middle">V</text>
+<text x="370" y="262" class="s" text-anchor="middle">Paging</text>
+<line x1="430" y1="100" x2="430" y2="190" class="ln" marker-end="url(#m-kv)"/>
+<rect x="403" y="196" width="54" height="22" rx="3" class="green"/>
+<rect x="403" y="220" width="54" height="22" rx="3" class="green"/>
+<text x="430" y="212" class="s" text-anchor="middle">K</text>
+<text x="430" y="236" class="s" text-anchor="middle">V</text>
+<text x="430" y="262" class="s" text-anchor="middle">maps</text>
+<line x1="490" y1="100" x2="490" y2="190" class="ln" marker-end="url(#m-kv)"/>
+<rect x="463" y="196" width="54" height="22" rx="3" class="green"/>
+<rect x="463" y="220" width="54" height="22" rx="3" class="green"/>
+<text x="490" y="212" class="s" text-anchor="middle">K</text>
+<text x="490" y="236" class="s" text-anchor="middle">V</text>
+<text x="490" y="262" class="s" text-anchor="middle">virtual</text>
+<rect x="523" y="196" width="54" height="46" rx="3" class="box" style="stroke-dasharray:4 4;fill:none;stroke:var(--text-muted)"/>
+<text x="588" y="216" class="s">… grows with</text>
+<text x="588" y="232" class="s">every token</text>
+<path d="M43,276 L43,284 L457,284 L457,276" class="lnd"/>
+<text x="43" y="304" class="s">step 3 reads all seven earlier K and V entries</text>
+<text x="700" y="304" class="s" text-anchor="end">one such row per layer: together, the KV cache in GPU memory</text>
+</svg>

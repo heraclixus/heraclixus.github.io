@@ -1,0 +1,159 @@
+<svg viewBox="0 0 720 512" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-vm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-vm" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-vm" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<text x="20" y="22" class="t">TRANSLATION THROUGH A PAGE TABLE, AND A PAGE FAULT</text>
+<text x="24" y="50">virtual pages</text>
+<text x="24" y="68" class="s">of one process</text>
+<text x="196" y="50">page table</text>
+<text x="430" y="50">physical frames</text>
+<text x="430" y="68" class="s">shared by all processes</text>
+<text x="600" y="50">disk</text>
+<text x="600" y="68" class="s">swap space</text>
+<text x="216" y="68" class="s" text-anchor="middle">page</text>
+<text x="266" y="68" class="s" text-anchor="middle">frame</text>
+<text x="321" y="68" class="s" text-anchor="middle">present</text>
+<rect x="24" y="78" width="100" height="26" rx="3" class="blue"/>
+<text x="74" y="96" class="mono" text-anchor="middle">page 0</text>
+<rect x="196" y="76" width="40" height="30" rx="0" class="box"/>
+<text x="216" y="96" class="mono" text-anchor="middle">0</text>
+<rect x="236" y="76" width="60" height="30" rx="0" class="box"/>
+<text x="266" y="96" class="mono" text-anchor="middle">5</text>
+<rect x="296" y="76" width="50" height="30" rx="0" class="box"/>
+<text x="321" y="96" class="mono" text-anchor="middle">1</text>
+<rect x="24" y="108" width="100" height="26" rx="3" class="blue"/>
+<text x="74" y="126" class="mono" text-anchor="middle">page 1</text>
+<rect x="196" y="106" width="40" height="30" rx="0" class="box"/>
+<text x="216" y="126" class="mono" text-anchor="middle">1</text>
+<rect x="236" y="106" width="60" height="30" rx="0" class="box"/>
+<text x="266" y="126" class="mono" text-anchor="middle">1</text>
+<rect x="296" y="106" width="50" height="30" rx="0" class="box"/>
+<text x="321" y="126" class="mono" text-anchor="middle">1</text>
+<rect x="24" y="138" width="100" height="26" rx="3" class="blue"/>
+<text x="74" y="156" class="mono" text-anchor="middle">page 2</text>
+<rect x="196" y="136" width="40" height="30" rx="0" class="box"/>
+<text x="216" y="156" class="mono" text-anchor="middle">2</text>
+<rect x="236" y="136" width="60" height="30" rx="0" class="box"/>
+<text x="266" y="156" class="mono" text-anchor="middle">6</text>
+<rect x="296" y="136" width="50" height="30" rx="0" class="box"/>
+<text x="321" y="156" class="mono" text-anchor="middle">1</text>
+<rect x="24" y="168" width="100" height="26" rx="3" class="blue"/>
+<text x="74" y="186" class="mono" text-anchor="middle">page 3</text>
+<rect x="196" y="166" width="40" height="30" rx="0" class="box"/>
+<text x="216" y="186" class="mono" text-anchor="middle">3</text>
+<rect x="236" y="166" width="60" height="30" rx="0" class="box"/>
+<text x="266" y="186" class="mono" text-anchor="middle">–</text>
+<rect x="296" y="166" width="50" height="30" rx="0" class="box"/>
+<text x="321" y="186" class="mono" text-anchor="middle">0</text>
+<rect x="24" y="198" width="100" height="26" rx="3" class="blue"/>
+<text x="74" y="216" class="mono" text-anchor="middle">page 4</text>
+<rect x="196" y="196" width="40" height="30" rx="0" class="box"/>
+<text x="216" y="216" class="mono" text-anchor="middle">4</text>
+<rect x="236" y="196" width="60" height="30" rx="0" class="box"/>
+<text x="266" y="216" class="mono" text-anchor="middle">3</text>
+<rect x="296" y="196" width="50" height="30" rx="0" class="box"/>
+<text x="321" y="216" class="mono" text-anchor="middle">1</text>
+<rect x="24" y="228" width="100" height="26" rx="3" class="blue"/>
+<text x="74" y="246" class="mono" text-anchor="middle">page 5</text>
+<rect x="196" y="226" width="40" height="30" rx="0" class="box"/>
+<text x="216" y="246" class="mono" text-anchor="middle">5</text>
+<rect x="236" y="226" width="60" height="30" rx="0" class="box"/>
+<text x="266" y="246" class="mono" text-anchor="middle">–</text>
+<rect x="296" y="226" width="50" height="30" rx="0" class="red"/>
+<text x="321" y="246" class="mono" text-anchor="middle">0</text>
+<rect x="430" y="76" width="110" height="20" rx="3" class="box"/>
+<text x="478" y="90.5" class="s" text-anchor="middle" style="font-size:11.5px">other process</text>
+<text x="535" y="90.5" class="s" text-anchor="end" style="font-size:9.5px">0</text>
+<rect x="430" y="98.5" width="110" height="20" rx="3" class="blue"/>
+<text x="478" y="113" class="mono" text-anchor="middle" style="font-size:11.5px">page 1</text>
+<text x="535" y="113" class="s" text-anchor="end" style="font-size:9.5px">1</text>
+<rect x="430" y="121" width="110" height="20" rx="3" class="box"/>
+<text x="478" y="135.5" class="s" text-anchor="middle" style="font-size:11.5px">other process</text>
+<text x="535" y="135.5" class="s" text-anchor="end" style="font-size:9.5px">2</text>
+<rect x="430" y="143.5" width="110" height="20" rx="3" class="blue"/>
+<text x="478" y="158" class="mono" text-anchor="middle" style="font-size:11.5px">page 4</text>
+<text x="535" y="158" class="s" text-anchor="end" style="font-size:9.5px">3</text>
+<rect x="430" y="166" width="110" height="20" rx="3" class="box" style="fill:none;stroke:var(--text-muted);stroke-dasharray:4 4"/>
+<text x="478" y="180.5" class="s" text-anchor="middle" style="font-size:11.5px">free</text>
+<text x="535" y="180.5" class="s" text-anchor="end" style="font-size:9.5px">4</text>
+<rect x="430" y="188.5" width="110" height="20" rx="3" class="blue"/>
+<text x="478" y="203" class="mono" text-anchor="middle" style="font-size:11.5px">page 0</text>
+<text x="535" y="203" class="s" text-anchor="end" style="font-size:9.5px">5</text>
+<rect x="430" y="211" width="110" height="20" rx="3" class="blue"/>
+<text x="478" y="225.5" class="mono" text-anchor="middle" style="font-size:11.5px">page 2</text>
+<text x="535" y="225.5" class="s" text-anchor="end" style="font-size:9.5px">6</text>
+<rect x="430" y="233.5" width="110" height="20" rx="3" class="box"/>
+<text x="478" y="248" class="s" text-anchor="middle" style="font-size:11.5px">other process</text>
+<text x="535" y="248" class="s" text-anchor="end" style="font-size:9.5px">7</text>
+<path d="M348,91 C390,91 388,198.5 427,198.5" class="ln" marker-end="url(#m-vm)"/>
+<path d="M348,121 C390,121 388,108.5 427,108.5" class="ln" marker-end="url(#m-vm)"/>
+<path d="M348,151 C390,151 388,221 427,221" class="ln" marker-end="url(#m-vm)"/>
+<path d="M348,211 C390,211 388,153.5 427,153.5" class="ln" marker-end="url(#m-vm)"/>
+<rect x="600" y="76" width="100" height="180" rx="8" class="box"/>
+<rect x="612" y="170" width="76" height="22" rx="3" class="blue"/>
+<text x="650" y="185.5" class="mono" text-anchor="middle">page 3</text>
+<rect x="612" y="230" width="76" height="22" rx="3" class="blue"/>
+<text x="650" y="245.5" class="mono" text-anchor="middle">page 5</text>
+<rect x="250" y="284" width="290" height="30" rx="4" class="violet"/>
+<text x="395" y="304" text-anchor="middle">operating system: page-fault handler</text>
+<line x1="126" y1="241" x2="193" y2="241" class="lna" marker-end="url(#ma-vm)"/>
+<circle cx="160" cy="226" r="8" style="fill:var(--accent)"/>
+<text x="160" y="230" class="on-k" text-anchor="middle" style="font-size:11px">1</text>
+<line x1="321" y1="258" x2="321" y2="281" class="lna" marker-end="url(#ma-vm)"/>
+<circle cx="336" cy="270" r="8" style="fill:var(--accent)"/>
+<text x="336" y="274" class="on-k" text-anchor="middle" style="font-size:11px">2</text>
+<path d="M540,299 L650,299 L650,259" class="lna" marker-end="url(#ma-vm)"/>
+<circle cx="595" cy="287" r="8" style="fill:var(--accent)"/>
+<text x="595" y="291" class="on-k" text-anchor="middle" style="font-size:11px">3</text>
+<path d="M610,241 C578,241 574,176 543,176" class="lna" marker-end="url(#ma-vm)"/>
+<circle cx="565" cy="226" r="8" style="fill:var(--accent)"/>
+<text x="565" y="230" class="on-k" text-anchor="middle" style="font-size:11px">4</text>
+<line x1="266" y1="283" x2="266" y2="259" class="lna" marker-end="url(#ma-vm)"/>
+<circle cx="251" cy="270" r="8" style="fill:var(--accent)"/>
+<text x="251" y="274" class="on-k" text-anchor="middle" style="font-size:11px">5</text>
+<text x="24" y="294" class="s">the MMU does the lookup in hardware</text>
+<text x="24" y="310" class="s">and caches recent entries in the TLB</text>
+<circle cx="32" cy="340" r="8" style="fill:var(--accent)"/>
+<text x="32" y="344" class="on-k" text-anchor="middle" style="font-size:11px">1</text>
+<text x="45" y="344" class="s">the program touches page 5</text>
+<circle cx="250" cy="340" r="8" style="fill:var(--accent)"/>
+<text x="250" y="344" class="on-k" text-anchor="middle" style="font-size:11px">2</text>
+<text x="263" y="344" class="s">page not present: a trap to the OS</text>
+<circle cx="500" cy="340" r="8" style="fill:var(--accent)"/>
+<text x="500" y="344" class="on-k" text-anchor="middle" style="font-size:11px">3</text>
+<text x="513" y="344" class="s">the OS reads page 5 from disk</text>
+<circle cx="32" cy="362" r="8" style="fill:var(--accent)"/>
+<text x="32" y="366" class="on-k" text-anchor="middle" style="font-size:11px">4</text>
+<text x="45" y="366" class="s">and places it in any free frame</text>
+<circle cx="250" cy="362" r="8" style="fill:var(--accent)"/>
+<text x="250" y="366" class="on-k" text-anchor="middle" style="font-size:11px">5</text>
+<text x="263" y="366" class="s">the OS fills in the entry and restarts the instruction</text>
+<line x1="20" y1="386" x2="700" y2="386" class="lnd"/>
+<text x="20" y="408" class="t">FRAGMENTATION</text>
+<text x="24" y="430">external: variable-sized allocations</text>
+<rect x="24" y="440" width="70" height="30" rx="0" class="blue"/>
+<text x="59" y="460" class="mono" text-anchor="middle">A</text>
+<rect x="94" y="440" width="30" height="30" rx="0" class="box" style="fill:none;stroke:var(--text-muted);stroke-dasharray:4 4"/>
+<text x="109" y="459" class="s" text-anchor="middle" style="font-size:11px">30</text>
+<rect x="124" y="440" width="80" height="30" rx="0" class="blue"/>
+<text x="164" y="460" class="mono" text-anchor="middle">B</text>
+<rect x="204" y="440" width="40" height="30" rx="0" class="box" style="fill:none;stroke:var(--text-muted);stroke-dasharray:4 4"/>
+<text x="224" y="459" class="s" text-anchor="middle" style="font-size:11px">40</text>
+<rect x="244" y="440" width="50" height="30" rx="0" class="blue"/>
+<text x="269" y="460" class="mono" text-anchor="middle">C</text>
+<rect x="294" y="440" width="30" height="30" rx="0" class="box" style="fill:none;stroke:var(--text-muted);stroke-dasharray:4 4"/>
+<text x="309" y="459" class="s" text-anchor="middle" style="font-size:11px">30</text>
+<rect x="324" y="440" width="10" height="30" rx="0" class="blue"/>
+<text x="24" y="488" class="s">100 KB is free in holes of 30, 40 and 30 KB,</text>
+<text x="24" y="504" class="s">yet a request for 50 KB fails: no hole is big enough</text>
+<text x="380" y="430">internal: fixed-size pages</text>
+<rect x="380" y="440" width="76" height="30" rx="0" class="blue"/>
+<text x="418" y="460" class="mono" text-anchor="middle" style="font-size:11.5px">4 KB</text>
+<rect x="460" y="440" width="76" height="30" rx="0" class="blue"/>
+<text x="498" y="460" class="mono" text-anchor="middle" style="font-size:11.5px">4 KB</text>
+<rect x="540" y="440" width="76" height="30" rx="0" class="blue"/>
+<text x="578" y="460" class="mono" text-anchor="middle" style="font-size:11.5px">4 KB</text>
+<rect x="620" y="440" width="76" height="30" rx="0" class="box" style="fill:url(#h-vm);stroke:var(--text-muted)"/>
+<rect x="620" y="440" width="38" height="30" rx="0" class="blue"/>
+<text x="639" y="460" class="mono" text-anchor="middle" style="font-size:11.5px">2 KB</text>
+<text x="380" y="488" class="s">a request for 14 KB gets four 4 KB pages, 16 KB,</text>
+<text x="380" y="504" class="s">and the last 2 KB is wasted inside the last page</text>
+</svg>

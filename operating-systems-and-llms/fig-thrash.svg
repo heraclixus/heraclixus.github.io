@@ -1,0 +1,16 @@
+<svg viewBox="0 0 720 280" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-thrash" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-thrash" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-thrash" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<line x1="80" y1="220" x2="690" y2="220" class="ln" marker-end="url(#m-thrash)"/>
+<line x1="80" y1="220" x2="80" y2="24" class="ln" marker-end="url(#m-thrash)"/>
+<text x="385" y="250" class="s" text-anchor="middle">requests admitted at once (more KV cache in use →)</text>
+<text x="36" y="125" class="s" text-anchor="middle" transform="rotate(-90 36 125)">tokens per second</text>
+<path d="M450,60.0 L680,60.0" class="lnd" style="stroke:var(--s-green);stroke-width:2.2"/>
+<path d="M80.0,220.0 L83.7,216.5 L87.4,213.0 L91.1,209.6 L94.8,206.3 L98.5,202.9 L102.2,199.6 L105.9,196.4 L109.6,193.2 L113.3,190.0 L117.0,186.9 L120.7,183.8 L124.4,180.8 L128.1,177.8 L131.8,174.8 L135.5,171.9 L139.2,169.0 L142.9,166.2 L146.6,163.4 L150.3,160.6 L154.0,157.9 L157.7,155.3 L161.4,152.6 L165.1,150.0 L168.8,147.5 L172.5,145.0 L176.2,142.5 L179.9,140.1 L183.6,137.7 L187.3,135.3 L191.0,133.0 L194.7,130.7 L198.4,128.5 L202.1,126.3 L205.8,124.1 L209.5,122.0 L213.2,119.9 L216.9,117.9 L220.6,115.9 L224.3,113.9 L228.0,112.0 L231.7,110.1 L235.4,108.3 L239.1,106.5 L242.8,104.7 L246.5,102.9 L250.2,101.2 L253.9,99.6 L257.6,98.0 L261.3,96.4 L265.0,94.8 L268.7,93.3 L272.4,91.8 L276.1,90.4 L279.8,89.0 L283.5,87.6 L287.2,86.3 L290.9,85.0 L294.6,83.7 L298.3,82.5 L302.0,81.3 L305.7,80.2 L309.4,79.0 L313.1,78.0 L316.8,76.9 L320.5,75.9 L324.2,74.9 L327.9,74.0 L331.6,73.0 L335.3,72.2 L339.0,71.3 L342.7,70.5 L346.4,69.7 L350.1,69.0 L353.8,68.3 L357.5,67.6 L361.2,66.9 L364.9,66.3 L368.6,65.7 L372.3,65.2 L376.0,64.6 L379.7,64.1 L383.4,63.7 L387.1,63.2 L390.8,62.8 L394.5,62.5 L398.2,62.1 L401.9,61.8 L405.6,61.5 L409.3,61.2 L413.0,61.0 L416.7,60.8 L420.4,60.6 L424.1,60.5 L427.8,60.3 L431.5,60.2 L435.2,60.1 L438.9,60.1 L442.6,60.0 L446.3,60.0 L450.0,60.0 C475,60.0 480,180 520,190 L680,198" class="ln" style="stroke:var(--s-red);stroke-width:2.6"/>
+<line x1="450" y1="30" x2="450" y2="220" class="lnd"/>
+<text x="444" y="38" class="s" text-anchor="end">the KV cache is full</text>
+<text x="528" y="150" class="c-red" style="font-size:13px">thrashing: requests are</text>
+<text x="528" y="166" class="c-red" style="font-size:13px">preempted, then swapped</text>
+<text x="528" y="182" class="c-red" style="font-size:13px">out or recomputed</text>
+<text x="470" y="50" class="c-green" style="font-size:13px">admission control: the rest queue</text>
+<text x="130" y="208" class="s">every admitted request’s working set fits in memory</text>
+</svg>

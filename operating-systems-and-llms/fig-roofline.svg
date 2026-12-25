@@ -1,0 +1,31 @@
+<svg viewBox="0 0 720 340" xmlns="http://www.w3.org/2000/svg">
+<defs><marker id="m-roofline" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mk" d="M0,0 L10,5 L0,10 z"/></marker><marker id="ma-roofline" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="mka" d="M0,0 L10,5 L0,10 z"/></marker><pattern id="h-roofline" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" class="hatch"/></pattern></defs>
+<line x1="96" y1="270" x2="690" y2="270" class="ln"/>
+<line x1="96" y1="270" x2="96" y2="30" class="ln"/>
+<line x1="140.703" y1="270" x2="140.703" y2="275" class="ln"/>
+<text x="140.703" y="290" class="s" text-anchor="middle">1</text>
+<line x1="289.203" y1="270" x2="289.203" y2="275" class="ln"/>
+<text x="289.203" y="290" class="s" text-anchor="middle">10</text>
+<line x1="437.703" y1="270" x2="437.703" y2="275" class="ln"/>
+<text x="437.703" y="290" class="s" text-anchor="middle">100</text>
+<line x1="586.203" y1="270" x2="586.203" y2="275" class="ln"/>
+<text x="586.203" y="290" class="s" text-anchor="middle">1,000</text>
+<text x="393" y="314" class="s" text-anchor="middle">operational intensity: FLOPs per byte read from HBM (log scale)</text>
+<text x="30" y="155" class="s" text-anchor="middle" transform="rotate(-90 30 155)">attainable FLOP/s (log scale)</text>
+<path d="M96.0,247.8 L504.1,63.0 L690.0,63.0 L690.0,270.0 L96.0,270.0 Z" class="box" style="stroke:none;opacity:0.7"/>
+<path d="M96.0,247.8 L504.1,63.0 L690.0,63.0" class="ln" style="stroke:var(--text);stroke-width:2.4"/>
+<line x1="504.106" y1="63.0176" x2="504.106" y2="270" class="lnd"/>
+<text x="510.106" y="115.018" class="s">ridge point ≈ 280</text>
+<text x="510.106" y="131.018" class="s">(on an NVIDIA H100)</text>
+<text x="171.015" y="183.795" class="s" font-style="italic">memory-bound:</text>
+<text x="171.015" y="199.795" class="s">bandwidth × intensity</text>
+<text x="592.35" y="51.0176" class="s" text-anchor="middle">compute-bound: peak FLOP/s</text>
+<circle cx="140.7" cy="227.5" r="6" class="k-red"/>
+<text x="150.703" y="231.515">decode, batch of 1</text>
+<circle cx="364.2" cy="126.3" r="6" class="k-amber"/>
+<text x="374.218" y="130.339">decode, batch of 32</text>
+<circle cx="498.3" cy="65.6" r="6" class="k-green"/>
+<text x="486.327" y="87.6337" text-anchor="end">decode, batch of 256</text>
+<circle cx="632.4" cy="63.0" r="6" class="k-blue"/>
+<text x="632.435" y="91.0176" text-anchor="middle">prefill, 2,048-token prompt</text>
+</svg>
